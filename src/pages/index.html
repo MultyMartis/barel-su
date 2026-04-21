@@ -1,0 +1,16 @@
+@@include("partials/layout/head.html", {"title":"Home | Gulp Starter","description":"Generic starter homepage for building static HTML projects with reusable structure and assets.","robots":"index,follow","ogType":"website","twitterCard":"summary"})
+<body>
+    @@include("partials/layout/header.html")
+
+    <main>
+        @@include("partials/sections/hero.html", {"title": "Gulp HTML/CSS/JS Starter", "text": "Production-ready starter for static layout, WordPress themes, and OpenCart templates.", "buttonText": "Open Modal", "buttonTarget": "demo-modal"})
+
+        @@include("partials/sections/advantages.html")
+        @@include("partials/sections/contacts.html")
+    </main>
+
+    @@include("partials/layout/footer.html")
+    @@include("partials/components/modal.html", {"id": "demo-modal", "title": "Demo Modal", "text": "This modal is controlled by main.js."})
+    @@include("partials/layout/scripts.html")
+</body>
+</html>

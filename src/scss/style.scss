@@ -1,0 +1,15 @@
+@use 'base/reset';
+@use 'base/base';
+@use 'utils/variables';
+
+@use 'layout/header';
+@use 'layout/footer';
+
+@use 'sections/hero';
+@use 'sections/page-intro';
+@use 'sections/advantages';
+@use 'sections/contacts';
+
+@use 'components/button';
+@use 'components/breadcrumb';
+@use 'components/modal';
