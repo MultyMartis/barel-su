@@ -39,7 +39,7 @@
 
 .faq-item__summary {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: space-between;
     gap: 16px;
     padding: 22px 0;
@@ -75,7 +75,8 @@
     flex: 0 0 22px;
     width: 22px;
     height: 22px;
-    align-self: center;
+    align-self: flex-start;
+    margin-top: 3px;
 }
 
 .faq-item__icon::before,
@@ -146,6 +147,10 @@
         padding: 16px 0;
         font-size: $barel-card-title-mobile;
         line-height: 1.4;
+    }
+
+    .faq-item__icon {
+        margin-top: 2px;
     }
 
     .faq-item__content {
