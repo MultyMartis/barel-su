@@ -280,6 +280,40 @@
     }
 }
 
+.catalog-card__link {
+    color: $barel-color-body;
+    text-decoration: none;
+    font-size: inherit;
+    font-weight: inherit;
+    line-height: inherit;
+    border-radius: 2px;
+    transition: color 0.15s ease, text-decoration-color 0.15s ease;
+
+    &:visited {
+        color: $barel-color-body;
+    }
+
+    &:hover {
+        color: #ff7a00;
+        text-decoration: underline;
+        text-decoration-color: rgba(255, 122, 0, 0.55);
+        text-underline-offset: 3px;
+    }
+
+    &:focus {
+        outline: none;
+    }
+
+    &:focus-visible {
+        outline: 2px solid #ff7a00;
+        outline-offset: 2px;
+    }
+
+    &:active {
+        color: #e86e00;
+    }
+}
+
 @media (min-width: 1025px) {
     .catalog {
         background-color: #ffffff;
