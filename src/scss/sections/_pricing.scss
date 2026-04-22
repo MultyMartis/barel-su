@@ -1,3 +1,5 @@
+@use '../utils/barel-scale' as *;
+
 .pricing {
     background-color: #faf8f6;
     border-bottom: 1px solid #e8e4df;
@@ -7,18 +9,18 @@
     width: 100%;
     max-width: 1230px;
     margin: 0 auto;
-    padding-top: 56px;
-    padding-bottom: 56px;
+    padding-top: $barel-section-pad-y-mobile;
+    padding-bottom: $barel-section-pad-y-mobile;
     padding-left: 15px;
     padding-right: 15px;
 }
 
 .pricing__title {
-    margin: 0 0 12px;
-    font-size: 28px;
-    font-weight: 700;
-    line-height: 1.2;
-    letter-spacing: 0.02em;
+    margin: 0 0 $barel-space-h2-to-lead-mobile;
+    font-size: $barel-heading-section-mobile;
+    font-weight: $barel-heading-section-weight;
+    line-height: $barel-heading-section-lh;
+    letter-spacing: $barel-heading-section-track;
     text-align: left;
     color: #1a1a1a;
 }
@@ -26,9 +28,9 @@
 .pricing__subtitle {
     margin: 0 0 28px;
     max-width: 920px;
-    font-size: 14px;
-    line-height: 1.55;
-    color: #6b6b6b;
+    font-size: $barel-lead-fs-mobile;
+    line-height: $barel-lead-lh;
+    color: $barel-color-lead;
 }
 
 .pricing__grid {
@@ -74,9 +76,9 @@
 
 .pricing-card__lead {
     margin: 0 0 16px;
-    font-size: 14px;
-    line-height: 1.45;
-    color: #6b6b6b;
+    font-size: $barel-lead-fs-mobile;
+    line-height: $barel-lead-lh;
+    color: $barel-color-lead;
 }
 
 .pricing-card__price {
@@ -119,9 +121,9 @@
     position: relative;
     margin: 0 0 11px;
     padding-left: 28px;
-    font-size: 14px;
-    line-height: 1.45;
-    color: #2b2b2b;
+    font-size: $barel-list-fs-mobile;
+    line-height: $barel-list-lh;
+    color: $barel-color-body;
 
     &:last-child {
         margin-bottom: 0;
@@ -160,7 +162,7 @@
     border: none;
     border-radius: 12px;
     font-family: inherit;
-    font-size: 15px;
+    font-size: $barel-body-fs-mobile;
     font-weight: 600;
     line-height: 1.25;
     text-align: center;
@@ -227,20 +229,21 @@
     }
 
     .pricing__container {
-        padding-top: 88px;
-        padding-bottom: 88px;
-        padding-left: 50px;
-        padding-right: 50px;
+        padding-top: $barel-section-pad-y-desktop;
+        padding-bottom: $barel-section-pad-y-desktop;
+        padding-left: $barel-section-pad-x-desktop;
+        padding-right: $barel-section-pad-x-desktop;
     }
 
     .pricing__title {
-        margin-bottom: 14px;
-        font-size: 36px;
+        margin-bottom: $barel-space-h2-to-lead-desktop;
+        font-size: $barel-heading-section-desktop;
     }
 
     .pricing__subtitle {
-        margin-bottom: 40px;
-        font-size: 15px;
+        margin-bottom: 36px;
+        font-size: $barel-lead-fs-desktop;
+        line-height: $barel-lead-lh-desktop;
     }
 
     .pricing__grid {
@@ -268,7 +271,8 @@
 
     .pricing-card__lead {
         margin-bottom: 18px;
-        font-size: 15px;
+        font-size: $barel-lead-fs-desktop;
+        line-height: $barel-lead-lh-desktop;
     }
 
     .pricing-card__price {
@@ -293,7 +297,7 @@
 
     .pricing-card__item {
         margin-bottom: 12px;
-        font-size: 15px;
+        font-size: $barel-list-fs-desktop;
         padding-left: 30px;
 
         &::before {
@@ -308,7 +312,7 @@
 
     .pricing-card__button {
         padding: 15px 20px;
-        font-size: 16px;
+        font-size: $barel-body-fs-desktop;
         border-radius: 12px;
     }
 }

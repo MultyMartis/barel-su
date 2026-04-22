@@ -1,3 +1,5 @@
+@use '../utils/barel-scale' as *;
+
 .sizes {
     background-color: #ffffff;
     border-bottom: 1px solid #e8e4df;
@@ -7,18 +9,18 @@
     width: 100%;
     max-width: 1230px;
     margin: 0 auto;
-    padding-top: 56px;
-    padding-bottom: 56px;
+    padding-top: $barel-section-pad-y-mobile;
+    padding-bottom: $barel-section-pad-y-mobile;
     padding-left: 15px;
     padding-right: 15px;
 }
 
 .sizes__title {
-    margin: 0 0 24px;
-    font-size: 28px;
-    font-weight: 700;
-    line-height: 1.2;
-    letter-spacing: 0.02em;
+    margin: 0 0 $barel-space-h2-to-content-mobile;
+    font-size: $barel-heading-section-mobile;
+    font-weight: $barel-heading-section-weight;
+    line-height: $barel-heading-section-lh;
+    letter-spacing: $barel-heading-section-track;
     text-align: left;
     color: #1a1a1a;
 }
@@ -36,10 +38,10 @@
     min-width: 560px;
     border-collapse: collapse;
     border-spacing: 0;
-    font-size: 14px;
+    font-size: $barel-list-fs-mobile;
     font-weight: 400;
-    line-height: 1.45;
-    color: #2b2b2b;
+    line-height: $barel-small-lh;
+    color: $barel-color-body;
 }
 
 .sizes__head .sizes__cell {
@@ -73,12 +75,12 @@
 }
 
 .sizes__note {
-    margin: 18px 0 0;
+    margin: 16px 0 0;
     max-width: 48em;
-    font-size: 13px;
-    line-height: 1.45;
+    font-size: $barel-small-fs;
+    line-height: $barel-small-lh;
     font-style: italic;
-    color: #6b6b6b;
+    color: $barel-color-lead;
 }
 
 @media (min-width: 1025px) {
@@ -87,15 +89,15 @@
     }
 
     .sizes__container {
-        padding-top: 88px;
-        padding-bottom: 88px;
-        padding-left: 50px;
-        padding-right: 50px;
+        padding-top: $barel-section-pad-y-desktop;
+        padding-bottom: $barel-section-pad-y-desktop;
+        padding-left: $barel-section-pad-x-desktop;
+        padding-right: $barel-section-pad-x-desktop;
     }
 
     .sizes__title {
-        margin-bottom: 40px;
-        font-size: 36px;
+        margin-bottom: $barel-space-h2-to-content-desktop;
+        font-size: $barel-heading-section-desktop;
     }
 
     .sizes__table-wrap {
@@ -104,7 +106,7 @@
 
     .sizes__table {
         min-width: 0;
-        font-size: 15px;
+        font-size: $barel-list-fs-desktop;
     }
 
     .sizes__head .sizes__cell {
@@ -124,7 +126,7 @@
     }
 
     .sizes__note {
-        margin-top: 20px;
-        font-size: 14px;
+        margin-top: 18px;
+        font-size: $barel-lead-fs-mobile;
     }
 }

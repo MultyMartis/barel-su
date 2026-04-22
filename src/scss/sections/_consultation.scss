@@ -1,3 +1,5 @@
+@use '../utils/barel-scale' as *;
+
 .consultation {
     background-color: #ffffff;
 }
@@ -6,8 +8,8 @@
     width: 100%;
     max-width: 1230px;
     margin: 0 auto;
-    padding-top: 32px;
-    padding-bottom: 56px;
+    padding-top: 48px;
+    padding-bottom: $barel-section-pad-y-mobile;
     padding-left: 15px;
     padding-right: 15px;
 }
@@ -64,10 +66,10 @@
 
 .consultation__lead {
     margin: 0 0 20px;
-    font-size: 13px;
+    font-size: $barel-lead-fs-mobile;
     font-weight: 400;
-    line-height: 1.5;
-    color: #6b6b6b;
+    line-height: $barel-lead-lh;
+    color: $barel-color-lead;
 }
 
 .consultation__form {
@@ -96,7 +98,7 @@
     border: 1px solid #e0dcd6;
     border-radius: 10px;
     font-family: inherit;
-    font-size: 14px;
+    font-size: $barel-lead-fs-mobile;
     font-weight: 400;
     line-height: 1.35;
     color: #1a1a1a;
@@ -130,7 +132,7 @@
     border: none;
     border-radius: 12px;
     font-family: inherit;
-    font-size: 15px;
+    font-size: $barel-body-fs-mobile;
     font-weight: 700;
     line-height: 1.2;
     letter-spacing: 0.02em;
@@ -151,18 +153,18 @@
 
 .consultation__note {
     margin: 0;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 400;
-    line-height: 1.45;
+    line-height: $barel-small-lh;
     color: #8a8a8a;
 }
 
 @media (min-width: 1025px) {
     .consultation__container {
-        padding-top: 40px;
-        padding-bottom: 88px;
-        padding-left: 50px;
-        padding-right: 50px;
+        padding-top: 56px;
+        padding-bottom: $barel-section-pad-y-desktop;
+        padding-left: $barel-section-pad-x-desktop;
+        padding-right: $barel-section-pad-x-desktop;
     }
 
     .consultation__inner {
@@ -195,8 +197,8 @@
 
     .consultation__lead {
         margin-bottom: 24px;
-        font-size: 14px;
-        line-height: 1.55;
+        font-size: $barel-lead-fs-desktop;
+        line-height: $barel-lead-lh-desktop;
     }
 
     .consultation__fields {
@@ -207,17 +209,17 @@
     .consultation__input,
     .consultation__textarea {
         padding: 14px 16px;
-        font-size: 15px;
+        font-size: $barel-list-fs-desktop;
     }
 
     .consultation__button {
         margin-bottom: 16px;
         padding: 16px 24px;
-        font-size: 16px;
+        font-size: $barel-body-fs-desktop;
         border-radius: 12px;
     }
 
     .consultation__note {
-        font-size: 12px;
+        font-size: $barel-small-fs;
     }
 }

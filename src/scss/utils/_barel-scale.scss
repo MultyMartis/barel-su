@@ -1,0 +1,53 @@
+// Typography + vertical rhythm for barel page sections (light UI blocks).
+// Consumed via @use from section/layout partials; not a global cascade.
+
+// --- Section shell ---
+$barel-section-pad-y-mobile: 56px;
+$barel-section-pad-y-desktop: 88px;
+$barel-section-pad-x-desktop: 50px;
+
+// --- Display / section headings (in-page h2 visual tier) ---
+$barel-heading-section-mobile: 28px;
+$barel-heading-section-desktop: 36px;
+$barel-heading-section-lh: 1.2;
+$barel-heading-section-track: 0.02em;
+$barel-heading-section-weight: 700;
+
+// --- H2 → first content (no subtitle): tight band ---
+$barel-space-h2-to-content-mobile: 24px;
+$barel-space-h2-to-content-desktop: 36px;
+
+// --- H2 → subtitle / lead line ---
+$barel-space-h2-to-lead-mobile: 12px;
+$barel-space-h2-to-lead-desktop: 14px;
+
+// --- Subtitle / section lead (muted) ---
+$barel-lead-fs-mobile: 14px;
+$barel-lead-fs-desktop: 15px;
+$barel-lead-lh: 1.55;
+$barel-lead-lh-desktop: 1.6;
+$barel-color-lead: #6b6b6b;
+
+// --- Body copy (primary on light bg) ---
+$barel-body-fs-mobile: 15px;
+$barel-body-fs-desktop: 16px;
+$barel-body-lh: 1.6;
+$barel-body-lh-relaxed: 1.65;
+$barel-color-body: #2b2b2b;
+
+// --- Secondary / card copy (slightly muted) ---
+$barel-color-muted: #6b6b6b;
+
+// --- Card titles (h3 tier) ---
+$barel-card-title-mobile: 16px;
+$barel-card-title-desktop: 17px;
+$barel-card-title-lh: 1.3;
+
+// --- List rows in cards ---
+$barel-list-fs-mobile: 14px;
+$barel-list-fs-desktop: 15px;
+$barel-list-lh: 1.5;
+
+// --- Small / legal / notes ---
+$barel-small-fs: 13px;
+$barel-small-lh: 1.45;

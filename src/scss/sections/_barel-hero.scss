@@ -1,3 +1,5 @@
+@use '../utils/barel-scale' as *;
+
 .barel-main {
     display: block;
 }
@@ -73,9 +75,9 @@
 
 .barel-hero__lead {
     margin: 0 0 20px;
-    font-size: 14px;
+    font-size: $barel-lead-fs-mobile;
     font-weight: 400;
-    line-height: 1.55;
+    line-height: $barel-lead-lh;
     color: rgba(255, 255, 255, 0.9);
     text-wrap: pretty;
 }
@@ -156,8 +158,8 @@
 
     .barel-hero__lead {
         margin-bottom: 26px;
-        font-size: 16px;
-        line-height: 1.55;
+        font-size: $barel-body-fs-desktop;
+        line-height: $barel-lead-lh-desktop;
         max-width: 520px;
     }
 

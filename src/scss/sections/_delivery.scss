@@ -1,3 +1,5 @@
+@use '../utils/barel-scale' as *;
+
 .delivery {
     background-color: #ffffff;
     border-bottom: 1px solid #e8e4df;
@@ -7,18 +9,18 @@
     width: 100%;
     max-width: 1230px;
     margin: 0 auto;
-    padding-top: 56px;
-    padding-bottom: 56px;
+    padding-top: $barel-section-pad-y-mobile;
+    padding-bottom: $barel-section-pad-y-mobile;
     padding-left: 15px;
     padding-right: 15px;
 }
 
 .delivery__title {
-    margin: 0 0 28px;
-    font-size: 28px;
-    font-weight: 700;
-    line-height: 1.2;
-    letter-spacing: 0.02em;
+    margin: 0 0 $barel-space-h2-to-content-mobile;
+    font-size: $barel-heading-section-mobile;
+    font-weight: $barel-heading-section-weight;
+    line-height: $barel-heading-section-lh;
+    letter-spacing: $barel-heading-section-track;
     text-align: left;
     color: #1a1a1a;
 }
@@ -58,16 +60,16 @@
     margin: 0 0 10px;
     font-size: 17px;
     font-weight: 700;
-    line-height: 1.3;
+    line-height: $barel-card-title-lh;
     color: #1a1a1a;
 }
 
 .delivery-card__text {
     margin: 0;
-    font-size: 14px;
+    font-size: $barel-lead-fs-mobile;
     font-weight: 400;
-    line-height: 1.55;
-    color: #5c5c5c;
+    line-height: $barel-lead-lh;
+    color: $barel-color-muted;
 }
 
 @media (min-width: 1025px) {
@@ -76,15 +78,15 @@
     }
 
     .delivery__container {
-        padding-top: 88px;
-        padding-bottom: 88px;
-        padding-left: 50px;
-        padding-right: 50px;
+        padding-top: $barel-section-pad-y-desktop;
+        padding-bottom: $barel-section-pad-y-desktop;
+        padding-left: $barel-section-pad-x-desktop;
+        padding-right: $barel-section-pad-x-desktop;
     }
 
     .delivery__title {
-        margin-bottom: 44px;
-        font-size: 36px;
+        margin-bottom: $barel-space-h2-to-content-desktop;
+        font-size: $barel-heading-section-desktop;
     }
 
     .delivery__grid {
@@ -113,6 +115,7 @@
     }
 
     .delivery-card__text {
-        font-size: 15px;
+        font-size: $barel-lead-fs-desktop;
+        line-height: $barel-lead-lh-desktop;
     }
 }

@@ -1,3 +1,5 @@
+@use '../utils/barel-scale' as *;
+
 .barel-top-layout {
     position: relative;
     z-index: 2;
@@ -142,9 +144,9 @@
 .barel-sidebar__link {
     display: block;
     padding: 4px 0;
-    font-size: 13px;
+    font-size: $barel-small-fs;
     font-weight: 500;
-    line-height: 1.45;
+    line-height: $barel-small-lh;
     color: #353535;
     text-decoration: none;
 }
@@ -166,7 +168,7 @@
     margin: 0 0 9px;
     padding: 0;
     font-size: 12px;
-    line-height: 1.45;
+    line-height: $barel-small-lh;
     color: #353535;
 }
 
@@ -249,16 +251,16 @@
     }
 
     .barel-sidebar__link {
-        font-size: 13px;
+        font-size: $barel-list-fs-mobile;
         padding: 5px 0;
     }
 
     .barel-sidebar__check {
-        font-size: 13px;
+        font-size: $barel-list-fs-mobile;
     }
 
     .barel-sidebar__download {
-        font-size: 13px;
+        font-size: $barel-list-fs-mobile;
     }
 
     .barel-sidebar__cta {

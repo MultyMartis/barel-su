@@ -1,3 +1,5 @@
+@use '../utils/barel-scale' as *;
+
 .video-gallery {
     background-color: #f9f5f0;
     border-bottom: 1px solid #e8e4df;
@@ -7,18 +9,18 @@
     width: 100%;
     max-width: 1230px;
     margin: 0 auto;
-    padding-top: 56px;
-    padding-bottom: 56px;
+    padding-top: $barel-section-pad-y-mobile;
+    padding-bottom: $barel-section-pad-y-mobile;
     padding-left: 15px;
     padding-right: 15px;
 }
 
 .video-gallery__title {
-    margin: 0 0 20px;
-    font-size: 28px;
-    font-weight: 700;
-    line-height: 1.2;
-    letter-spacing: 0.02em;
+    margin: 0 0 $barel-space-h2-to-content-mobile;
+    font-size: $barel-heading-section-mobile;
+    font-weight: $barel-heading-section-weight;
+    line-height: $barel-heading-section-lh;
+    letter-spacing: $barel-heading-section-track;
     text-align: left;
     color: #1a1a1a;
 }
@@ -105,19 +107,19 @@
     }
 
     .video-gallery__container {
-        padding-top: 88px;
-        padding-bottom: 88px;
-        padding-left: 50px;
-        padding-right: 50px;
+        padding-top: $barel-section-pad-y-desktop;
+        padding-bottom: $barel-section-pad-y-desktop;
+        padding-left: $barel-section-pad-x-desktop;
+        padding-right: $barel-section-pad-x-desktop;
     }
 
     .video-gallery__title {
-        margin-bottom: 28px;
-        font-size: 36px;
+        margin-bottom: 32px;
+        font-size: $barel-heading-section-desktop;
     }
 
     .video-gallery__main {
-        margin-bottom: 26px;
+        margin-bottom: 24px;
     }
 
     .video-gallery__main .video-card {
