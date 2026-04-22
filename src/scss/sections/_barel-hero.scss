@@ -1,0 +1,178 @@
+.barel-main {
+    display: block;
+}
+
+.barel-hero {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    margin-top: -70px;
+    padding-top: 70px;
+    padding-bottom: 0;
+    overflow: hidden;
+    border-radius: 0 0 20px 20px;
+    min-height: clamp(400px, 64vh, 620px);
+}
+
+.barel-hero__media {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.barel-hero__image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 48% 38%;
+}
+
+.barel-hero__overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        105deg,
+        rgba(8, 8, 10, 0.82) 0%,
+        rgba(8, 8, 10, 0.5) 38%,
+        rgba(8, 8, 10, 0.22) 72%,
+        rgba(8, 8, 10, 0.12) 100%
+    );
+    pointer-events: none;
+}
+
+.barel-hero__container {
+    position: relative;
+    z-index: 2;
+    box-sizing: border-box;
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    justify-content: flex-end;
+    width: 100%;
+    max-width: 1230px;
+    margin: 0 auto;
+    padding: 24px 15px 44px;
+}
+
+.barel-hero__content {
+    max-width: 520px;
+}
+
+.barel-hero__title {
+    margin: 0 0 12px;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: 0.02em;
+    color: #ffffff;
+    text-wrap: balance;
+}
+
+.barel-hero__lead {
+    margin: 0 0 20px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.9);
+    text-wrap: pretty;
+}
+
+.barel-hero__actions {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 11px;
+}
+
+.barel-hero__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 13px 22px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    text-decoration: none;
+    text-align: center;
+    border: 2px solid transparent;
+}
+
+.barel-hero__btn--primary {
+    color: #ffffff;
+    background-color: #ff7a00;
+    border-color: #ff7a00;
+    box-shadow: 0 6px 20px rgba(255, 122, 0, 0.28);
+}
+
+.barel-hero__btn--primary:hover {
+    background-color: #e86e00;
+    border-color: #e86e00;
+    box-shadow: 0 8px 24px rgba(255, 122, 0, 0.32);
+}
+
+.barel-hero__btn--ghost {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.04);
+    border-color: rgba(255, 255, 255, 0.72);
+}
+
+.barel-hero__btn--ghost:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-color: #ffffff;
+}
+
+@media (min-width: 1025px) {
+    .barel-hero {
+        margin-top: -78px;
+        padding-top: 78px;
+        border-radius: 0 0 26px 26px;
+        min-height: clamp(440px, 68vh, 720px);
+    }
+
+    .barel-hero__image {
+        object-position: 50% 36%;
+    }
+
+    .barel-hero__container {
+        padding: 32px 50px 72px;
+    }
+
+    .barel-hero__content {
+        max-width: 580px;
+    }
+
+    .barel-hero__title {
+        margin-bottom: 16px;
+        font-size: 38px;
+        line-height: 1.1;
+    }
+
+    .barel-hero__lead {
+        margin-bottom: 26px;
+        font-size: 16px;
+        line-height: 1.55;
+        max-width: 520px;
+    }
+
+    .barel-hero__actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 14px;
+    }
+
+    .barel-hero__btn {
+        min-width: 188px;
+        min-height: 52px;
+        padding: 14px 24px;
+        font-size: 13px;
+        border-radius: 11px;
+    }
+}

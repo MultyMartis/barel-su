@@ -117,7 +117,11 @@
     }
 
     .video-gallery__main {
-        margin-bottom: 22px;
+        margin-bottom: 26px;
+    }
+
+    .video-gallery__main .video-card {
+        border-radius: 14px;
     }
 
     .video-gallery__thumbs {
@@ -136,6 +140,10 @@
         flex: none;
         min-width: 0;
         scroll-snap-align: none;
+    }
+
+    .video-gallery__thumb .video-card {
+        border-radius: 12px;
     }
 
     .video-card__play {

@@ -83,14 +83,14 @@
     }
 
     .delivery__title {
-        margin-bottom: 40px;
+        margin-bottom: 44px;
         font-size: 36px;
     }
 
     .delivery__grid {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 28px 36px;
+        gap: 32px 40px;
         align-items: start;
     }
 
