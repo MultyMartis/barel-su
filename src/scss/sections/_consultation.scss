@@ -181,8 +181,8 @@
 
     .consultation__panel {
         max-width: none;
-        margin: 20px 16px 24px;
-        padding: 24px 20px 22px;
+        margin: 20px 14px 24px;
+        padding: 26px 18px 24px;
         border-radius: 16px;
         background-color: #ffffff;
         backdrop-filter: none;
@@ -210,12 +210,18 @@
 
     .consultation__input,
     .consultation__textarea {
-        padding: 13px 14px;
+        min-height: 48px;
+        padding: 14px 16px;
         font-size: $barel-lead-fs-mobile;
+    }
+
+    .consultation__textarea {
+        min-height: 100px;
     }
 
     .consultation__button {
         margin: 0 0 14px;
+        min-height: 50px;
         padding: 15px 20px;
         font-size: $barel-body-fs-mobile;
     }

@@ -218,7 +218,7 @@
 
     .barel-top-layout__grid {
         grid-template-columns: 1fr;
-        gap: 24px;
+        gap: 20px;
     }
 
     .barel-top-layout__content {
@@ -264,7 +264,8 @@
 
     .barel-sidebar__link {
         font-size: $barel-small-fs;
-        padding: 4px 0;
+        padding: 6px 0;
+        line-height: 1.4;
     }
 
     .barel-sidebar__check {
@@ -276,7 +277,7 @@
     }
 
     .barel-sidebar__cta {
-        min-height: 46px;
+        min-height: 48px;
         font-size: 13px;
     }
 }

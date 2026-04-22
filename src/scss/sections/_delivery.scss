@@ -92,7 +92,7 @@
     .delivery__grid {
         display: flex;
         flex-direction: column;
-        gap: 32px;
+        gap: 36px;
         align-items: stretch;
     }
 
@@ -116,6 +116,6 @@
 
     .delivery-card__text {
         font-size: $barel-lead-fs-mobile;
-        line-height: $barel-lead-lh;
+        line-height: 1.55;
     }
 }

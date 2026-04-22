@@ -227,6 +227,33 @@
     .site-header--barel .site-header__menu {
         justify-content: flex-start;
     }
+
+    .site-header--barel .site-header__menu-link {
+        display: inline-block;
+        padding: 6px 0;
+    }
+
+    .site-header--barel .site-header__search {
+        min-width: 44px;
+        min-height: 44px;
+        padding: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .site-header--barel .site-header__logo {
+        font-size: 16px;
+    }
+
+    .site-header--barel .site-header__logo-icon {
+        width: 24px;
+        height: 24px;
+    }
+
+    .site-header--barel .site-header__phone {
+        font-size: 12px;
+        letter-spacing: 0.01em;
+    }
 }
 
 @media (max-width: 767px) {

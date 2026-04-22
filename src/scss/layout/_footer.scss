@@ -230,7 +230,7 @@
 
     .site-footer__grid {
         grid-template-columns: 1fr;
-        gap: 36px;
+        gap: 32px;
     }
 
     .site-footer__tagline {
@@ -250,9 +250,9 @@
     .site-footer__sub {
         flex-direction: column;
         align-items: stretch;
-        gap: 16px;
-        margin-top: 40px;
-        padding-top: 24px;
+        gap: 18px;
+        margin-top: 36px;
+        padding-top: 28px;
     }
 
     .site-footer__legal {

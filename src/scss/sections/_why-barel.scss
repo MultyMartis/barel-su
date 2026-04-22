@@ -113,7 +113,7 @@
     .why-barel__list--mobile {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 28px 24px;
+        gap: 26px 20px;
     }
 
     .why-barel__list--desktop {
@@ -146,6 +146,10 @@
     .why-barel__list--mobile {
         display: flex;
         flex-direction: column;
-        gap: 28px;
+        gap: 32px;
+    }
+
+    .why-barel__name {
+        line-height: 1.35;
     }
 }
