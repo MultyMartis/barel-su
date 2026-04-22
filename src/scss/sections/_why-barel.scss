@@ -2,18 +2,20 @@
 
 .why-barel {
     background-color: #ffffff;
-    border-bottom: 1px solid #e8e4df;
+    border-bottom: 1px solid #e5e5e5;
 }
 
 .why-barel__container {
-    padding-top: $barel-section-pad-y-mobile;
-    padding-bottom: $barel-section-pad-y-mobile;
+    padding-top: $barel-section-pad-y-desktop;
+    padding-bottom: $barel-section-pad-y-desktop;
+    padding-left: $barel-section-pad-x-desktop;
+    padding-right: $barel-section-pad-x-desktop;
 }
 
 .why-barel__title {
-    margin: 0 0 $barel-space-h2-to-content-mobile;
-    max-width: 920px;
-    font-size: $barel-heading-section-mobile;
+    margin: 0 0 $barel-space-h2-to-content-desktop;
+    max-width: none;
+    font-size: $barel-heading-section-desktop;
     font-weight: $barel-heading-section-weight;
     line-height: $barel-heading-section-lh;
     letter-spacing: $barel-heading-section-track;
@@ -27,14 +29,25 @@
     list-style: none;
 }
 
-.why-barel__list--desktop {
+.why-barel__list--mobile {
     display: none;
 }
 
-.why-barel__list--mobile {
-    display: flex;
-    flex-direction: column;
-    gap: 28px;
+.why-barel__list--desktop {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 40px;
+    row-gap: 40px;
+}
+
+.why-barel__list--desktop .why-barel__badge {
+    width: 44px;
+    height: 44px;
+    margin-bottom: 16px;
+    font-size: 13px;
+    color: #ff7a00;
+    background-color: #ffffff;
+    border: 2px solid #ff7a00;
 }
 
 .why-barel__item {
@@ -64,8 +77,8 @@
 }
 
 .why-barel__name {
-    margin: 0 0 10px;
-    font-size: $barel-card-title-mobile;
+    margin: 0 0 12px;
+    font-size: $barel-card-title-desktop;
     font-weight: 700;
     line-height: $barel-card-title-lh;
     color: #1a1a1a;
@@ -74,66 +87,65 @@
 .why-barel__text {
     margin: 0;
     max-width: 100%;
-    font-size: $barel-lead-fs-mobile;
-    line-height: $barel-body-lh;
+    font-size: $barel-lead-fs-desktop;
+    line-height: $barel-body-lh-relaxed;
     color: $barel-color-muted;
 }
 
-@media (min-width: 580px) and (max-width: 1024px) {
+@media (max-width: 1024px) {
+    .why-barel {
+        border-bottom-color: #e8e4df;
+    }
+
+    .why-barel__container {
+        padding-top: $barel-section-pad-y-mobile;
+        padding-bottom: $barel-section-pad-y-mobile;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .why-barel__title {
+        margin: 0 0 $barel-space-h2-to-content-mobile;
+        max-width: 920px;
+        font-size: $barel-heading-section-mobile;
+    }
+
     .why-barel__list--mobile {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 28px 24px;
     }
-}
 
-@media (min-width: 1025px) {
-    .why-barel {
-        border-bottom-color: #e5e5e5;
-    }
-
-    .why-barel__container {
-        padding-top: $barel-section-pad-y-desktop;
-        padding-bottom: $barel-section-pad-y-desktop;
-        padding-left: $barel-section-pad-x-desktop;
-        padding-right: $barel-section-pad-x-desktop;
-    }
-
-    .why-barel__title {
-        margin-bottom: $barel-space-h2-to-content-desktop;
-        max-width: none;
-        font-size: $barel-heading-section-desktop;
-    }
-
-    .why-barel__list--mobile {
+    .why-barel__list--desktop {
         display: none;
     }
 
-    .why-barel__list--desktop {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        column-gap: 40px;
-        row-gap: 40px;
-    }
-
-    .why-barel__list--desktop .why-barel__badge {
-        width: 44px;
-        height: 44px;
-        margin-bottom: 16px;
-        font-size: 13px;
-        color: #ff7a00;
-        background-color: #ffffff;
-        border: 2px solid #ff7a00;
-    }
-
     .why-barel__name {
-        margin-bottom: 12px;
-        font-size: $barel-card-title-desktop;
+        margin: 0 0 10px;
+        font-size: $barel-card-title-mobile;
     }
 
     .why-barel__text {
-        font-size: $barel-lead-fs-desktop;
-        line-height: $barel-body-lh-relaxed;
+        font-size: $barel-lead-fs-mobile;
+        line-height: $barel-body-lh;
         color: $barel-color-muted;
+    }
+
+    .why-barel__badge {
+        width: 36px;
+        height: 36px;
+        margin-bottom: 12px;
+        font-size: 12px;
+        color: #ffffff;
+        background-color: #ff7a00;
+        border: 2px solid #ff7a00;
+    }
+}
+
+@media (max-width: 579px) {
+    .why-barel__list--mobile {
+        display: flex;
+        flex-direction: column;
+        gap: 28px;
     }
 }

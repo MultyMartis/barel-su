@@ -8,7 +8,7 @@
 .site-header--barel {
     padding: 0;
     border-bottom: none;
-    margin-bottom: -70px;
+    margin-bottom: -78px;
     background-color: rgba(10, 10, 10, 0.82);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
@@ -16,23 +16,23 @@
 }
 
 .site-header__inner {
-    padding-top: 10px;
-    padding-bottom: 10px;
+    padding-top: 12px;
+    padding-bottom: 12px;
 }
 
 .site-header__row {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 10px 16px;
-    min-height: 44px;
+    gap: 12px 24px;
+    min-height: 48px;
 }
 
 .site-header__logo {
     display: inline-flex;
     align-items: center;
-    gap: 8px;
-    font-size: 17px;
+    gap: 10px;
+    font-size: 19px;
     font-weight: 700;
     line-height: 1.2;
     letter-spacing: 0.02em;
@@ -72,7 +72,7 @@
     flex-wrap: wrap;
     align-items: center;
     justify-content: center;
-    gap: 6px 14px;
+    gap: 8px 20px;
     margin: 0;
     padding: 0;
     list-style: none;
@@ -84,10 +84,10 @@
 }
 
 .site-header__menu-link {
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 600;
     line-height: 1.2;
-    letter-spacing: 0.07em;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     text-decoration: none;
     color: rgba(255, 255, 255, 0.88);
@@ -101,7 +101,7 @@
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 10px 16px;
+    gap: 12px 20px;
     margin-left: auto;
 }
 
@@ -136,7 +136,7 @@
 }
 
 .site-header__phone {
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 600;
     line-height: 1.2;
     letter-spacing: 0.02em;
@@ -178,6 +178,42 @@
 }
 
 @media (max-width: 1024px) {
+    .site-header--barel {
+        margin-bottom: -70px;
+    }
+
+    .site-header__inner {
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    .site-header__row {
+        min-height: 44px;
+        gap: 10px 16px;
+    }
+
+    .site-header__logo {
+        gap: 8px;
+        font-size: 17px;
+    }
+
+    .site-header__menu {
+        gap: 6px 14px;
+    }
+
+    .site-header__menu-link {
+        font-size: 11px;
+        letter-spacing: 0.07em;
+    }
+
+    .site-header__tools {
+        gap: 10px 16px;
+    }
+
+    .site-header__phone {
+        font-size: 13px;
+    }
+
     .site-header--barel .site-header__nav {
         flex-basis: 100%;
         order: 3;
@@ -202,43 +238,5 @@
     .site-header:not(.site-header--barel) .site-header__menu {
         flex-wrap: wrap;
         gap: 16px;
-    }
-}
-
-@media (min-width: 1025px) {
-    .site-header--barel {
-        margin-bottom: -78px;
-    }
-
-    .site-header__inner {
-        padding-top: 12px;
-        padding-bottom: 12px;
-    }
-
-    .site-header__row {
-        min-height: 48px;
-        gap: 12px 24px;
-    }
-
-    .site-header__logo {
-        gap: 10px;
-        font-size: 19px;
-    }
-
-    .site-header__menu {
-        gap: 8px 20px;
-    }
-
-    .site-header__menu-link {
-        font-size: 12px;
-        letter-spacing: 0.08em;
-    }
-
-    .site-header__tools {
-        gap: 12px 20px;
-    }
-
-    .site-header__phone {
-        font-size: 14px;
     }
 }

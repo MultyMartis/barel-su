@@ -1,19 +1,21 @@
 @use '../utils/barel-scale' as *;
 
 .material-advantages {
-    background-color: #f5f3f0;
-    border-bottom: 1px solid #e8e4df;
+    background-color: #f7f5f2;
+    border-bottom: 1px solid #e5e5e5;
 }
 
 .material-advantages__container {
-    padding-top: $barel-section-pad-y-mobile;
-    padding-bottom: $barel-section-pad-y-mobile;
+    padding-top: $barel-section-pad-y-desktop;
+    padding-bottom: $barel-section-pad-y-desktop;
+    padding-left: $barel-section-pad-x-desktop;
+    padding-right: $barel-section-pad-x-desktop;
 }
 
 .material-advantages__title {
-    margin: 0 auto $barel-space-h2-to-content-mobile;
+    margin: 0 auto $barel-space-h2-to-content-desktop;
     max-width: 920px;
-    font-size: $barel-heading-section-mobile;
+    font-size: $barel-heading-section-desktop;
     font-weight: $barel-heading-section-weight;
     line-height: $barel-heading-section-lh;
     letter-spacing: $barel-heading-section-track;
@@ -29,13 +31,14 @@
 }
 
 .material-advantages__list--desktop {
-    display: none;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 32px 40px;
+    max-width: none;
 }
 
 .material-advantages__list--mobile {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 26px;
+    display: none;
 }
 
 .material-advantages__item {
@@ -49,9 +52,9 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 60px;
-    height: 60px;
-    margin-bottom: 14px;
+    width: 68px;
+    height: 68px;
+    margin-bottom: 18px;
     border-radius: 10px;
     background-color: #151515;
 }
@@ -62,8 +65,8 @@
 }
 
 .material-advantages__name {
-    margin: 0 0 8px;
-    font-size: $barel-card-title-mobile;
+    margin: 0 0 10px;
+    font-size: $barel-card-title-desktop;
     font-weight: 700;
     line-height: $barel-card-title-lh;
     color: #1a1a1a;
@@ -71,68 +74,66 @@
 
 .material-advantages__text {
     margin: 0;
-    max-width: 320px;
-    font-size: $barel-lead-fs-mobile;
-    line-height: $barel-lead-lh;
-    color: $barel-color-muted;
+    max-width: none;
+    font-size: $barel-lead-fs-desktop;
+    line-height: $barel-lead-lh-desktop;
+    color: $barel-color-lead;
 }
 
-@media (min-width: 580px) and (max-width: 1024px) {
+@media (max-width: 1024px) {
+    .material-advantages {
+        background-color: #f5f3f0;
+        border-bottom-color: #e8e4df;
+    }
+
+    .material-advantages__container {
+        padding-top: $barel-section-pad-y-mobile;
+        padding-bottom: $barel-section-pad-y-mobile;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .material-advantages__title {
+        margin: 0 auto $barel-space-h2-to-content-mobile;
+        font-size: $barel-heading-section-mobile;
+    }
+
+    .material-advantages__list--desktop {
+        display: none;
+    }
+
     .material-advantages__list--mobile {
+        display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 28px 22px;
     }
 
     .material-advantages__text {
         max-width: none;
-    }
-}
-
-@media (min-width: 1025px) {
-    .material-advantages {
-        background-color: #f7f5f2;
-        border-bottom-color: #e5e5e5;
-    }
-
-    .material-advantages__container {
-        padding-top: $barel-section-pad-y-desktop;
-        padding-bottom: $barel-section-pad-y-desktop;
-        padding-left: $barel-section-pad-x-desktop;
-        padding-right: $barel-section-pad-x-desktop;
-    }
-
-    .material-advantages__title {
-        margin-bottom: $barel-space-h2-to-content-desktop;
-        font-size: $barel-heading-section-desktop;
-    }
-
-    .material-advantages__list--mobile {
-        display: none;
-    }
-
-    .material-advantages__list--desktop {
-        display: grid;
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 32px 40px;
-        max-width: none;
+        font-size: $barel-lead-fs-mobile;
+        line-height: $barel-lead-lh;
+        color: $barel-color-muted;
     }
 
     .material-advantages__icon-wrap {
-        width: 68px;
-        height: 68px;
-        margin-bottom: 18px;
-        border-radius: 10px;
+        width: 60px;
+        height: 60px;
+        margin-bottom: 14px;
     }
 
     .material-advantages__name {
-        margin-bottom: 10px;
-        font-size: $barel-card-title-desktop;
+        margin-bottom: 8px;
+        font-size: $barel-card-title-mobile;
+    }
+}
+
+@media (max-width: 579px) {
+    .material-advantages__list--mobile {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 26px;
     }
 
     .material-advantages__text {
-        max-width: none;
-        font-size: $barel-lead-fs-desktop;
-        line-height: $barel-lead-lh-desktop;
-        color: $barel-color-lead;
+        max-width: 320px;
     }
 }

@@ -2,35 +2,39 @@
 
 .portfolio-examples {
     background-color: #ffffff;
-    border-bottom: 1px solid #e8e4df;
+    border-bottom: 1px solid #e5e5e5;
 }
 
 .portfolio-examples__container {
     width: 100%;
     max-width: 1230px;
     margin: 0 auto;
-    padding-top: $barel-section-pad-y-mobile;
-    padding-bottom: $barel-section-pad-y-mobile;
-    padding-left: 15px;
-    padding-right: 15px;
+    padding-top: $barel-section-pad-y-desktop;
+    padding-bottom: $barel-section-pad-y-desktop;
+    padding-left: $barel-section-pad-x-desktop;
+    padding-right: $barel-section-pad-x-desktop;
 }
 
 .portfolio-examples__header {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
     align-items: flex-start;
-    gap: 18px;
-    margin-bottom: $barel-space-h2-to-content-mobile;
+    gap: 24px 32px;
+    margin-bottom: $barel-space-h2-to-content-desktop;
 }
 
 .portfolio-examples__heading {
+    flex: 1 1 auto;
     width: 100%;
-    max-width: 720px;
+    min-width: 0;
+    max-width: 820px;
 }
 
 .portfolio-examples__title {
-    margin: 0 0 $barel-space-h2-to-lead-mobile;
-    font-size: $barel-heading-section-mobile;
+    margin: 0 0 $barel-space-h2-to-lead-desktop;
+    font-size: $barel-heading-section-desktop;
     font-weight: $barel-heading-section-weight;
     line-height: $barel-heading-section-lh;
     letter-spacing: $barel-heading-section-track;
@@ -40,23 +44,24 @@
 
 .portfolio-examples__subtitle {
     margin: 0;
-    font-size: $barel-lead-fs-mobile;
-    line-height: $barel-lead-lh;
+    font-size: $barel-lead-fs-desktop;
+    line-height: $barel-lead-lh-desktop;
     color: $barel-color-lead;
 }
 
 .portfolio-examples__nav {
     display: flex;
     flex-shrink: 0;
-    gap: 10px;
+    margin-top: 4px;
+    gap: 12px;
 }
 
 .portfolio-examples__button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 44px;
-    height: 44px;
+    width: 48px;
+    height: 48px;
     margin: 0;
     padding: 0;
     border: 1px solid #e0d8cf;
@@ -89,22 +94,23 @@
     overflow-y: hidden;
     -webkit-overflow-scrolling: touch;
     scroll-snap-type: x mandatory;
-    scroll-padding-left: 0;
+    scroll-padding-left: 50px;
     scrollbar-width: thin;
-    margin-left: -15px;
-    margin-right: -15px;
-    padding-left: 15px;
-    padding-right: 15px;
+    margin-left: -50px;
+    margin-right: -50px;
+    padding-left: 50px;
+    padding-right: 50px;
 }
 
 .portfolio-examples__track {
     display: flex;
-    gap: 12px;
+    gap: 22px;
     padding-bottom: 4px;
 }
 
 .portfolio-examples__slide {
-    flex: 0 0 min(82vw, 320px);
+    flex: 0 0 calc((100cqi - 3 * 22px) / 4);
+    max-width: none;
     scroll-snap-align: start;
     scroll-snap-stop: normal;
 }
@@ -112,7 +118,7 @@
 .portfolio-examples__card {
     position: relative;
     margin: 0;
-    border-radius: 14px;
+    border-radius: 16px;
     overflow: hidden;
     background-color: #ede8e2;
 }
@@ -128,10 +134,10 @@
 .portfolio-examples__watermark {
     position: absolute;
     left: 50%;
-    bottom: 22%;
+    bottom: 20%;
     transform: translateX(-50%);
     font-family: Georgia, 'Times New Roman', Times, serif;
-    font-size: clamp(1.75rem, 7vw, 2.5rem);
+    font-size: clamp(1.5rem, 2.2vw, 2.25rem);
     font-style: italic;
     font-weight: 400;
     line-height: 1;
@@ -141,76 +147,72 @@
     white-space: nowrap;
 }
 
-@media (min-width: 1025px) {
+@media (max-width: 1024px) {
     .portfolio-examples {
-        border-bottom-color: #e5e5e5;
+        border-bottom-color: #e8e4df;
     }
 
     .portfolio-examples__container {
-        padding-top: $barel-section-pad-y-desktop;
-        padding-bottom: $barel-section-pad-y-desktop;
-        padding-left: $barel-section-pad-x-desktop;
-        padding-right: $barel-section-pad-x-desktop;
+        padding-top: $barel-section-pad-y-mobile;
+        padding-bottom: $barel-section-pad-y-mobile;
+        padding-left: 15px;
+        padding-right: 15px;
     }
 
     .portfolio-examples__header {
-        flex-direction: row;
-        flex-wrap: nowrap;
-        justify-content: space-between;
+        flex-direction: column;
         align-items: flex-start;
-        gap: 24px 32px;
-        margin-bottom: $barel-space-h2-to-content-desktop;
+        gap: 18px;
+        margin-bottom: $barel-space-h2-to-content-mobile;
     }
 
     .portfolio-examples__heading {
-        flex: 1 1 auto;
-        min-width: 0;
-        max-width: 820px;
+        max-width: 720px;
     }
 
     .portfolio-examples__title {
-        margin-bottom: $barel-space-h2-to-lead-desktop;
-        font-size: $barel-heading-section-desktop;
+        margin: 0 0 $barel-space-h2-to-lead-mobile;
+        font-size: $barel-heading-section-mobile;
     }
 
     .portfolio-examples__subtitle {
-        font-size: $barel-lead-fs-desktop;
-        line-height: $barel-lead-lh-desktop;
+        font-size: $barel-lead-fs-mobile;
+        line-height: $barel-lead-lh;
     }
 
     .portfolio-examples__nav {
-        margin-top: 4px;
-        gap: 12px;
+        margin-top: 0;
+        gap: 10px;
     }
 
     .portfolio-examples__button {
-        width: 48px;
-        height: 48px;
+        width: 44px;
+        height: 44px;
     }
 
     .portfolio-examples__slider {
-        margin-left: -50px;
-        margin-right: -50px;
-        padding-left: 50px;
-        padding-right: 50px;
-        scroll-padding-left: 50px;
+        margin-left: -15px;
+        margin-right: -15px;
+        padding-left: 15px;
+        padding-right: 15px;
+        scroll-padding-left: 0;
     }
 
     .portfolio-examples__track {
-        gap: 22px;
+        gap: 12px;
     }
 
     .portfolio-examples__slide {
-        flex: 0 0 calc((100cqi - 3 * 22px) / 4);
+        flex: 0 0 min(82vw, 320px);
         max-width: none;
     }
 
     .portfolio-examples__card {
-        border-radius: 16px;
+        border-radius: 14px;
     }
 
     .portfolio-examples__watermark {
-        bottom: 20%;
-        font-size: clamp(1.5rem, 2.2vw, 2.25rem);
+        bottom: 22%;
+        font-size: clamp(1.75rem, 7vw, 2.5rem);
     }
 }

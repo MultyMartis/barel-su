@@ -2,23 +2,23 @@
 
 .seo-text {
     background-color: #ffffff;
-    border-bottom: 1px solid #e8e4df;
+    border-bottom: 1px solid #e5e5e5;
 }
 
 .seo-text__container {
     width: 100%;
     max-width: 1230px;
     margin: 0 auto;
-    padding-top: $barel-section-pad-y-mobile;
-    padding-bottom: $barel-section-pad-y-mobile;
-    padding-left: 15px;
-    padding-right: 15px;
+    padding-top: $barel-section-pad-y-desktop;
+    padding-bottom: $barel-section-pad-y-desktop;
+    padding-left: $barel-section-pad-x-desktop;
+    padding-right: $barel-section-pad-x-desktop;
 }
 
 .seo-text__title {
-    margin: 0 0 $barel-space-h2-to-content-mobile;
+    margin: 0 0 $barel-space-h2-to-content-desktop;
     max-width: 920px;
-    font-size: $barel-heading-section-mobile;
+    font-size: $barel-heading-section-desktop;
     font-weight: $barel-heading-section-weight;
     line-height: $barel-heading-section-lh;
     letter-spacing: $barel-heading-section-track;
@@ -31,38 +31,38 @@
 }
 
 .seo-text__paragraph {
-    margin: 0 0 16px;
-    font-size: $barel-lead-fs-mobile;
+    margin: 0 0 18px;
+    font-size: $barel-body-fs-desktop;
     font-weight: 400;
-    line-height: $barel-body-lh;
-    color: $barel-color-muted;
+    line-height: $barel-body-lh-relaxed;
+    color: $barel-color-lead;
 }
 
 .seo-text__paragraph:last-child {
     margin-bottom: 0;
 }
 
-@media (min-width: 1025px) {
+@media (max-width: 1024px) {
     .seo-text {
-        border-bottom-color: #e5e5e5;
+        border-bottom-color: #e8e4df;
     }
 
     .seo-text__container {
-        padding-top: $barel-section-pad-y-desktop;
-        padding-bottom: $barel-section-pad-y-desktop;
-        padding-left: $barel-section-pad-x-desktop;
-        padding-right: $barel-section-pad-x-desktop;
+        padding-top: $barel-section-pad-y-mobile;
+        padding-bottom: $barel-section-pad-y-mobile;
+        padding-left: 15px;
+        padding-right: 15px;
     }
 
     .seo-text__title {
-        margin-bottom: $barel-space-h2-to-content-desktop;
-        font-size: $barel-heading-section-desktop;
+        margin: 0 0 $barel-space-h2-to-content-mobile;
+        font-size: $barel-heading-section-mobile;
     }
 
     .seo-text__paragraph {
-        margin-bottom: 18px;
-        font-size: $barel-body-fs-desktop;
-        line-height: $barel-body-lh-relaxed;
-        color: $barel-color-lead;
+        margin: 0 0 16px;
+        font-size: $barel-lead-fs-mobile;
+        line-height: $barel-body-lh;
+        color: $barel-color-muted;
     }
 }

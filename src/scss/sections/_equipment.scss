@@ -2,17 +2,19 @@
 
 .equipment {
     background-color: #ffffff;
-    border-bottom: 1px solid #e8e4df;
+    border-bottom: 1px solid #e5e5e5;
 }
 
 .equipment__container {
-    padding-top: $barel-section-pad-y-mobile;
-    padding-bottom: $barel-section-pad-y-mobile;
+    padding-top: $barel-section-pad-y-desktop;
+    padding-bottom: $barel-section-pad-y-desktop;
+    padding-left: $barel-section-pad-x-desktop;
+    padding-right: $barel-section-pad-x-desktop;
 }
 
 .equipment__title {
-    margin: 0 0 $barel-space-h2-to-content-mobile;
-    font-size: $barel-heading-section-mobile;
+    margin: 0 0 $barel-space-h2-to-content-desktop;
+    font-size: $barel-heading-section-desktop;
     font-weight: $barel-heading-section-weight;
     line-height: $barel-heading-section-lh;
     letter-spacing: $barel-heading-section-track;
@@ -20,15 +22,14 @@
     color: #1a1a1a;
 }
 
-.equipment__grid {
-    display: none;
-    gap: 20px;
+.equipment__grid--desktop {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 36px 32px;
 }
 
 .equipment__grid--mobile {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
+    display: none;
 }
 
 .equipment__grid--mobile .equipment-card__title {
@@ -38,15 +39,15 @@
 
 .equipment-card {
     margin: 0;
-    padding: 22px 20px;
+    padding: 34px 30px;
     border: 1px solid #ede8e2;
-    border-radius: 12px;
+    border-radius: 16px;
     background-color: #f9f7f5;
 }
 
 .equipment-card__title {
-    margin: 0 0 16px;
-    font-size: $barel-card-title-mobile;
+    margin: 0 0 22px;
+    font-size: 18px;
     font-weight: 700;
     line-height: $barel-card-title-lh;
     color: #1a1a1a;
@@ -58,11 +59,11 @@
     list-style: none;
 }
 
-.equipment__grid--mobile .equipment-card__item {
+.equipment__grid--desktop .equipment-card__item {
     position: relative;
-    margin: 0 0 11px;
-    padding-left: 20px;
-    font-size: $barel-list-fs-mobile;
+    margin: 0 0 12px;
+    padding-left: 28px;
+    font-size: $barel-list-fs-desktop;
     line-height: $barel-list-lh;
     color: $barel-color-body;
 
@@ -74,57 +75,68 @@
         content: '';
         position: absolute;
         left: 0;
-        top: 0.5em;
-        width: 6px;
-        height: 6px;
+        top: 0.2em;
+        width: 16px;
+        height: 16px;
+        border-radius: 50%;
         background-color: #ff7a00;
-        border-radius: 1px;
+    }
+
+    &::after {
+        content: '';
+        position: absolute;
+        left: 4px;
+        top: calc(0.2em + 4px);
+        width: 4px;
+        height: 7px;
+        border: solid #ffffff;
+        border-width: 0 1.5px 1.5px 0;
+        transform: rotate(45deg);
     }
 }
 
-@media (min-width: 1025px) {
+@media (max-width: 1024px) {
     .equipment {
-        border-bottom-color: #e5e5e5;
+        border-bottom-color: #e8e4df;
     }
 
     .equipment__container {
-        padding-top: $barel-section-pad-y-desktop;
-        padding-bottom: $barel-section-pad-y-desktop;
-        padding-left: $barel-section-pad-x-desktop;
-        padding-right: $barel-section-pad-x-desktop;
+        padding-top: $barel-section-pad-y-mobile;
+        padding-bottom: $barel-section-pad-y-mobile;
+        padding-left: 15px;
+        padding-right: 15px;
     }
 
     .equipment__title {
-        margin-bottom: $barel-space-h2-to-content-desktop;
-        font-size: $barel-heading-section-desktop;
-    }
-
-    .equipment__grid--mobile {
-        display: none;
+        margin: 0 0 $barel-space-h2-to-content-mobile;
+        font-size: $barel-heading-section-mobile;
     }
 
     .equipment__grid--desktop {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 36px 32px;
+        display: none;
+    }
+
+    .equipment__grid--mobile {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
     }
 
     .equipment-card {
-        padding: 34px 30px;
-        border-radius: 16px;
+        padding: 22px 20px;
+        border-radius: 12px;
     }
 
     .equipment-card__title {
-        margin-bottom: 22px;
-        font-size: 18px;
-        line-height: $barel-card-title-lh;
+        margin: 0 0 16px;
+        font-size: $barel-card-title-mobile;
     }
 
-    .equipment__grid--desktop .equipment-card__item {
+    .equipment__grid--mobile .equipment-card__item {
         position: relative;
-        margin: 0 0 12px;
-        padding-left: 28px;
-        font-size: $barel-list-fs-desktop;
+        margin: 0 0 11px;
+        padding-left: 20px;
+        font-size: $barel-list-fs-mobile;
         line-height: $barel-list-lh;
         color: $barel-color-body;
 
@@ -136,23 +148,11 @@
             content: '';
             position: absolute;
             left: 0;
-            top: 0.2em;
-            width: 16px;
-            height: 16px;
-            border-radius: 50%;
+            top: 0.5em;
+            width: 6px;
+            height: 6px;
             background-color: #ff7a00;
-        }
-
-        &::after {
-            content: '';
-            position: absolute;
-            left: 4px;
-            top: calc(0.2em + 4px);
-            width: 4px;
-            height: 7px;
-            border: solid #ffffff;
-            border-width: 0 1.5px 1.5px 0;
-            transform: rotate(45deg);
+            border-radius: 1px;
         }
     }
 }

@@ -1,23 +1,23 @@
 @use '../utils/barel-scale' as *;
 
 .video-gallery {
-    background-color: #f9f5f0;
-    border-bottom: 1px solid #e8e4df;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
 }
 
 .video-gallery__container {
     width: 100%;
     max-width: 1230px;
     margin: 0 auto;
-    padding-top: $barel-section-pad-y-mobile;
-    padding-bottom: $barel-section-pad-y-mobile;
-    padding-left: 15px;
-    padding-right: 15px;
+    padding-top: $barel-section-pad-y-desktop;
+    padding-bottom: $barel-section-pad-y-desktop;
+    padding-left: $barel-section-pad-x-desktop;
+    padding-right: $barel-section-pad-x-desktop;
 }
 
 .video-gallery__title {
-    margin: 0 0 $barel-space-h2-to-content-mobile;
-    font-size: $barel-heading-section-mobile;
+    margin: 0 0 32px;
+    font-size: $barel-heading-section-desktop;
     font-weight: $barel-heading-section-weight;
     line-height: $barel-heading-section-lh;
     letter-spacing: $barel-heading-section-track;
@@ -26,27 +26,32 @@
 }
 
 .video-gallery__main {
-    margin-bottom: 16px;
+    margin-bottom: 24px;
+}
+
+.video-gallery__main .video-card {
+    border-radius: 14px;
 }
 
 .video-gallery__thumbs {
-    display: flex;
-    flex-wrap: nowrap;
-    gap: 10px;
-    margin-left: -15px;
-    margin-right: -15px;
-    padding-left: 15px;
-    padding-right: 15px;
-    overflow-x: auto;
-    overflow-y: hidden;
-    -webkit-overflow-scrolling: touch;
-    scroll-snap-type: x mandatory;
-    scrollbar-width: thin;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 0;
+    padding-right: 0;
+    overflow: visible;
+    scroll-snap-type: none;
 }
 
 .video-gallery__thumb {
-    flex: 0 0 min(44vw, 200px);
-    scroll-snap-align: start;
+    min-width: 0;
+    scroll-snap-align: none;
+}
+
+.video-gallery__thumb .video-card {
+    border-radius: 12px;
 }
 
 .video-card {
@@ -73,8 +78,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 48px;
-    height: 48px;
+    width: 56px;
+    height: 56px;
     margin: 0;
     padding: 0;
     border: none;
@@ -85,8 +90,8 @@
 }
 
 .video-card__play--large {
-    width: 64px;
-    height: 64px;
+    width: 88px;
+    height: 88px;
 }
 
 .video-card__play-icon {
@@ -95,78 +100,82 @@
 }
 
 .video-card__play--large .video-card__play-icon {
-    width: 26px;
-    height: 30px;
-    margin-left: 4px;
+    width: 32px;
+    height: 36px;
+    margin-left: 5px;
 }
 
-@media (min-width: 1025px) {
+.video-gallery__thumb .video-card__play-icon {
+    width: 20px;
+    height: 23px;
+    margin-left: 3px;
+}
+
+@media (max-width: 1024px) {
     .video-gallery {
-        background-color: #ffffff;
-        border-bottom-color: #e5e5e5;
+        background-color: #f9f5f0;
+        border-bottom-color: #e8e4df;
     }
 
     .video-gallery__container {
-        padding-top: $barel-section-pad-y-desktop;
-        padding-bottom: $barel-section-pad-y-desktop;
-        padding-left: $barel-section-pad-x-desktop;
-        padding-right: $barel-section-pad-x-desktop;
+        padding-top: $barel-section-pad-y-mobile;
+        padding-bottom: $barel-section-pad-y-mobile;
+        padding-left: 15px;
+        padding-right: 15px;
     }
 
     .video-gallery__title {
-        margin-bottom: 32px;
-        font-size: $barel-heading-section-desktop;
+        margin: 0 0 $barel-space-h2-to-content-mobile;
+        font-size: $barel-heading-section-mobile;
     }
 
     .video-gallery__main {
-        margin-bottom: 24px;
+        margin-bottom: 16px;
     }
 
     .video-gallery__main .video-card {
-        border-radius: 14px;
-    }
-
-    .video-gallery__thumbs {
-        display: grid;
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 20px;
-        margin-left: 0;
-        margin-right: 0;
-        padding-left: 0;
-        padding-right: 0;
-        overflow: visible;
-        scroll-snap-type: none;
-    }
-
-    .video-gallery__thumb {
-        flex: none;
-        min-width: 0;
-        scroll-snap-align: none;
-    }
-
-    .video-gallery__thumb .video-card {
         border-radius: 12px;
     }
 
+    .video-gallery__thumbs {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 10px;
+        margin-left: -15px;
+        margin-right: -15px;
+        padding-left: 15px;
+        padding-right: 15px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: thin;
+    }
+
+    .video-gallery__thumb {
+        flex: 0 0 min(44vw, 200px);
+        scroll-snap-align: start;
+    }
+
     .video-card__play {
-        width: 56px;
-        height: 56px;
+        width: 48px;
+        height: 48px;
     }
 
     .video-card__play--large {
-        width: 88px;
-        height: 88px;
+        width: 64px;
+        height: 64px;
     }
 
     .video-card__play--large .video-card__play-icon {
-        width: 32px;
-        height: 36px;
-        margin-left: 5px;
+        width: 26px;
+        height: 30px;
+        margin-left: 4px;
     }
 
     .video-gallery__thumb .video-card__play-icon {
-        width: 20px;
-        height: 23px;
+        width: revert;
+        height: revert;
         margin-left: 3px;
     }
 }

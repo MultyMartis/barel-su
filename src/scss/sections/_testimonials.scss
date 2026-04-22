@@ -2,22 +2,22 @@
 
 .testimonials {
     background-color: #ffffff;
-    border-bottom: 1px solid #e8e4df;
+    border-bottom: 1px solid #e5e5e5;
 }
 
 .testimonials__container {
     width: 100%;
     max-width: 1230px;
     margin: 0 auto;
-    padding-top: $barel-section-pad-y-mobile;
-    padding-bottom: $barel-section-pad-y-mobile;
-    padding-left: 15px;
-    padding-right: 15px;
+    padding-top: $barel-section-pad-y-desktop;
+    padding-bottom: $barel-section-pad-y-desktop;
+    padding-left: $barel-section-pad-x-desktop;
+    padding-right: $barel-section-pad-x-desktop;
 }
 
 .testimonials__title {
-    margin: 0 0 $barel-space-h2-to-content-mobile;
-    font-size: $barel-heading-section-mobile;
+    margin: 0 0 $barel-space-h2-to-content-desktop;
+    font-size: $barel-heading-section-desktop;
     font-weight: $barel-heading-section-weight;
     line-height: $barel-heading-section-lh;
     letter-spacing: $barel-heading-section-track;
@@ -27,8 +27,8 @@
 
 .testimonials__grid {
     display: grid;
-    grid-template-columns: 1fr;
-    gap: 14px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 28px;
     align-items: stretch;
 }
 
@@ -37,9 +37,9 @@
     flex-direction: column;
     height: 100%;
     margin: 0;
-    padding: 22px 20px 24px;
+    padding: 28px 26px 30px;
     border: 1px solid #ede8e2;
-    border-radius: 14px;
+    border-radius: 16px;
     background-color: #f9f4f0;
 }
 
@@ -50,7 +50,7 @@
     justify-content: space-between;
     align-items: flex-start;
     gap: 12px;
-    margin-bottom: 14px;
+    margin-bottom: 16px;
 }
 
 .testimonial-card__stars {
@@ -64,6 +64,8 @@
 .testimonial-card__star {
     display: block;
     flex-shrink: 0;
+    width: 19px;
+    height: 19px;
 }
 
 .testimonial-card__quote {
@@ -71,7 +73,7 @@
     flex-shrink: 0;
     margin-top: -2px;
     font-family: Georgia, 'Times New Roman', Times, serif;
-    font-size: 2.125rem;
+    font-size: 2.25rem;
     font-weight: 700;
     line-height: 1;
     color: #ff7a00;
@@ -83,16 +85,16 @@
 
 .testimonial-card__text {
     flex: 1 1 auto;
-    margin: 0 0 16px;
-    font-size: $barel-body-fs-mobile;
+    margin: 0 0 18px;
+    font-size: $barel-list-fs-desktop;
     font-weight: 400;
-    line-height: $barel-body-lh;
+    line-height: $barel-body-lh-relaxed;
     color: $barel-color-body;
 }
 
 .testimonial-card__author {
     margin: 0 0 6px;
-    font-size: $barel-body-fs-mobile;
+    font-size: $barel-body-fs-desktop;
     font-weight: 700;
     line-height: 1.35;
     color: #1a1a1a;
@@ -100,64 +102,64 @@
 
 .testimonial-card__meta {
     margin: 0;
-    font-size: $barel-small-fs;
+    font-size: $barel-lead-fs-mobile;
     font-weight: 400;
-    line-height: $barel-small-lh;
+    line-height: $barel-lead-lh;
     color: #7a7269;
 }
 
-@media (min-width: 1025px) {
+@media (max-width: 1024px) {
     .testimonials {
-        border-bottom-color: #e5e5e5;
+        border-bottom-color: #e8e4df;
     }
 
     .testimonials__container {
-        padding-top: $barel-section-pad-y-desktop;
-        padding-bottom: $barel-section-pad-y-desktop;
-        padding-left: $barel-section-pad-x-desktop;
-        padding-right: $barel-section-pad-x-desktop;
+        padding-top: $barel-section-pad-y-mobile;
+        padding-bottom: $barel-section-pad-y-mobile;
+        padding-left: 15px;
+        padding-right: 15px;
     }
 
     .testimonials__title {
-        margin-bottom: $barel-space-h2-to-content-desktop;
-        font-size: $barel-heading-section-desktop;
+        margin: 0 0 $barel-space-h2-to-content-mobile;
+        font-size: $barel-heading-section-mobile;
     }
 
     .testimonials__grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 24px 28px;
+        grid-template-columns: 1fr;
+        gap: 14px;
     }
 
     .testimonial-card {
-        padding: 28px 26px 30px;
-        border-radius: 16px;
+        padding: 22px 20px 24px;
+        border-radius: 14px;
     }
 
     .testimonial-card__top {
-        margin-bottom: 16px;
+        margin-bottom: 14px;
     }
 
     .testimonial-card__star {
-        width: 19px;
-        height: 19px;
+        width: auto;
+        height: auto;
     }
 
     .testimonial-card__quote {
-        font-size: 2.25rem;
+        font-size: 2.125rem;
     }
 
     .testimonial-card__text {
-        margin-bottom: 18px;
-        font-size: $barel-list-fs-desktop;
-        line-height: $barel-body-lh-relaxed;
+        margin: 0 0 16px;
+        font-size: $barel-body-fs-mobile;
+        line-height: $barel-body-lh;
     }
 
     .testimonial-card__author {
-        font-size: $barel-body-fs-desktop;
+        font-size: $barel-body-fs-mobile;
     }
 
     .testimonial-card__meta {
-        font-size: $barel-lead-fs-mobile;
-        line-height: $barel-lead-lh;
+        font-size: $barel-small-fs;
+        line-height: $barel-small-lh;
     }
 }

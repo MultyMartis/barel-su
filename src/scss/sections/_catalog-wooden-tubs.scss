@@ -1,22 +1,24 @@
 @use '../utils/barel-scale' as *;
 
 .catalog {
-    background-color: #fcf9f6;
-    border-bottom: 1px solid #e8e4df;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
 }
 
 .catalog__container {
-    padding-top: $barel-section-pad-y-mobile;
-    padding-bottom: $barel-section-pad-y-mobile;
+    padding-top: $barel-section-pad-y-desktop;
+    padding-bottom: $barel-section-pad-y-desktop;
+    padding-left: $barel-section-pad-x-desktop;
+    padding-right: $barel-section-pad-x-desktop;
 }
 
 .catalog__intro {
-    margin-bottom: 28px;
+    margin-bottom: 40px;
 }
 
 .catalog__title {
-    margin: 0 0 $barel-space-h2-to-lead-mobile;
-    font-size: $barel-heading-section-mobile;
+    margin: 0 0 $barel-space-h2-to-lead-desktop;
+    font-size: $barel-heading-section-desktop;
     font-weight: $barel-heading-section-weight;
     line-height: $barel-heading-section-lh;
     letter-spacing: $barel-heading-section-track;
@@ -26,42 +28,47 @@
 .catalog__lead {
     margin: 0;
     max-width: 920px;
-    font-size: $barel-lead-fs-mobile;
-    line-height: $barel-lead-lh;
+    font-size: $barel-lead-fs-desktop;
+    line-height: $barel-lead-lh-desktop;
     color: $barel-color-lead;
 }
 
 .catalog__lead--desktop {
+    display: block;
+}
+
+.catalog__lead--mobile {
     display: none;
 }
 
 .catalog__layout {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
+    display: grid;
+    grid-template-columns: minmax(252px, 1fr) minmax(0, 3fr);
+    gap: 28px 36px;
+    align-items: start;
 }
 
 .catalog__sidebar {
     flex-shrink: 0;
-    width: 100%;
+    width: auto;
 }
 
 .catalog-sidebar {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 18px;
 }
 
 .catalog-sidebar__panel {
     margin: 0;
-    padding: 18px 16px;
+    padding: 20px 18px;
     border-radius: 10px;
     background-color: #f4f1ed;
 }
 
 .catalog-sidebar__panel--lead {
-    padding-top: 16px;
-    padding-bottom: 18px;
+    padding-top: 18px;
+    padding-bottom: 20px;
 }
 
 .catalog-sidebar__list {
@@ -73,9 +80,9 @@
 .catalog-sidebar__item {
     display: flex;
     align-items: flex-start;
-    gap: 11px;
-    margin: 0 0 12px;
-    font-size: $barel-list-fs-mobile;
+    gap: 12px;
+    margin: 0 0 14px;
+    font-size: $barel-list-fs-desktop;
     line-height: $barel-list-lh;
     color: $barel-color-body;
 
@@ -87,8 +94,8 @@
 .catalog-sidebar__mark {
     position: relative;
     flex-shrink: 0;
-    width: 20px;
-    height: 20px;
+    width: 22px;
+    height: 22px;
     margin-top: 1px;
     border-radius: 50%;
     background-color: #ff7a00;
@@ -96,8 +103,8 @@
     &::after {
         content: '';
         position: absolute;
-        left: 6px;
-        top: 3px;
+        left: 7px;
+        top: 4px;
         width: 5px;
         height: 9px;
         border: solid #ffffff;
@@ -112,8 +119,8 @@
 }
 
 .catalog-sidebar__form-title {
-    margin: 0 0 14px;
-    font-size: 16px;
+    margin: 0 0 16px;
+    font-size: 17px;
     font-weight: 700;
     line-height: 1.25;
     color: #1a1a1a;
@@ -122,7 +129,7 @@
 .catalog-sidebar__form {
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 13px;
 }
 
 .catalog-sidebar__field {
@@ -196,14 +203,14 @@
     list-style: none;
 }
 
-.catalog__grid--desktop {
+.catalog__grid--mobile {
     display: none;
 }
 
-.catalog__grid--mobile {
+.catalog__grid--desktop {
     display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 20px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 26px;
 }
 
 .catalog-card {
@@ -221,12 +228,12 @@
     flex-shrink: 0;
     align-items: center;
     justify-content: center;
-    min-height: 48px;
+    min-height: 56px;
     margin: 0;
-    padding: 11px 14px;
+    padding: 13px 18px;
     font-size: 15px;
     font-weight: 700;
-    line-height: 1.25;
+    line-height: 1.28;
     text-align: center;
     color: #ffffff;
     background-color: #ff7a00;
@@ -234,7 +241,7 @@
 
 .catalog-card__body {
     flex-grow: 1;
-    padding: 20px 18px 18px;
+    padding: 22px 24px 24px;
     background-color: #f4f1ed;
 }
 
@@ -246,9 +253,9 @@
 
 .catalog-card__item {
     position: relative;
-    margin: 0 0 10px;
-    padding-left: 18px;
-    font-size: $barel-body-fs-mobile;
+    margin: 0 0 9px;
+    padding-left: 16px;
+    font-size: $barel-list-fs-desktop;
     line-height: $barel-list-lh;
     color: $barel-color-body;
 
@@ -260,18 +267,6 @@
         content: '';
         position: absolute;
         left: 0;
-        top: 0.55em;
-        width: 6px;
-        height: 6px;
-        background-color: #ff7a00;
-        border-radius: 1px;
-    }
-}
-
-.catalog__grid--desktop .catalog-card__item {
-    padding-left: 16px;
-
-    &::before {
         top: 0.52em;
         width: 4px;
         height: 4px;
@@ -314,120 +309,124 @@
     }
 }
 
-@media (min-width: 1025px) {
+.barel-top-layout__content > .catalog {
+    background-color: #fcf9f6;
+    border-bottom-color: #e5e5e5;
+}
+
+@media (max-width: 1024px) {
     .catalog {
-        background-color: #ffffff;
-        border-bottom-color: #e5e5e5;
+        background-color: #fcf9f6;
+        border-bottom-color: #e8e4df;
     }
 
     .catalog__container {
-        padding-top: $barel-section-pad-y-desktop;
-        padding-bottom: $barel-section-pad-y-desktop;
-        padding-left: $barel-section-pad-x-desktop;
-        padding-right: $barel-section-pad-x-desktop;
+        padding-top: $barel-section-pad-y-mobile;
+        padding-bottom: $barel-section-pad-y-mobile;
+        padding-left: 15px;
+        padding-right: 15px;
     }
 
     .catalog__intro {
-        margin-bottom: 40px;
+        margin-bottom: 28px;
     }
 
     .catalog__title {
-        margin-bottom: $barel-space-h2-to-lead-desktop;
-        font-size: $barel-heading-section-desktop;
+        margin: 0 0 $barel-space-h2-to-lead-mobile;
+        font-size: $barel-heading-section-mobile;
     }
 
     .catalog__lead {
-        font-size: $barel-lead-fs-desktop;
-        line-height: $barel-lead-lh-desktop;
-        color: $barel-color-lead;
+        font-size: $barel-lead-fs-mobile;
+        line-height: $barel-lead-lh;
     }
 
     .catalog__lead--desktop {
-        display: block;
-    }
-
-    .catalog__lead--mobile {
         display: none;
     }
 
+    .catalog__lead--mobile {
+        display: block;
+    }
+
     .catalog__layout {
-        display: grid;
-        grid-template-columns: minmax(252px, 1fr) minmax(0, 3fr);
-        gap: 28px 36px;
-        align-items: start;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
     }
 
     .catalog__sidebar {
-        width: auto;
+        width: 100%;
     }
 
     .catalog-sidebar {
-        gap: 18px;
+        gap: 16px;
     }
 
     .catalog-sidebar__panel {
-        padding: 20px 18px;
+        padding: 18px 16px;
     }
 
     .catalog-sidebar__panel--lead {
-        padding-top: 18px;
-        padding-bottom: 20px;
+        padding-top: 16px;
+        padding-bottom: 18px;
     }
 
     .catalog-sidebar__item {
-        margin-bottom: 14px;
-        gap: 12px;
-        font-size: $barel-list-fs-desktop;
+        margin: 0 0 12px;
+        gap: 11px;
+        font-size: $barel-list-fs-mobile;
     }
 
     .catalog-sidebar__form-title {
-        margin-bottom: 16px;
-        font-size: 17px;
+        margin: 0 0 14px;
+        font-size: 16px;
     }
 
     .catalog-sidebar__form {
-        gap: 13px;
+        gap: 12px;
     }
 
     .catalog-sidebar__mark {
-        width: 22px;
-        height: 22px;
+        width: 20px;
+        height: 20px;
 
         &::after {
-            left: 7px;
-            top: 4px;
+            left: 6px;
+            top: 3px;
         }
     }
 
     .catalog__grid--mobile {
-        display: none;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
     }
 
     .catalog__grid--desktop {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 26px;
+        display: none;
     }
 
     .catalog-card__head {
-        min-height: 56px;
-        padding: 13px 18px;
-        font-size: 15px;
-        line-height: 1.28;
+        min-height: 48px;
+        padding: 11px 14px;
+        line-height: 1.25;
     }
 
     .catalog-card__body {
-        padding: 22px 24px 24px;
+        padding: 20px 18px 18px;
     }
 
     .catalog-card__item {
-        margin-bottom: 9px;
-        font-size: $barel-list-fs-desktop;
-        line-height: $barel-list-lh;
-    }
+        margin: 0 0 10px;
+        font-size: $barel-body-fs-mobile;
 
-    .barel-top-layout__content > .catalog {
-        background-color: #fcf9f6;
-        border-bottom-color: #e5e5e5;
+        &::before {
+            top: 0.55em;
+            width: 6px;
+            height: 6px;
+            border-radius: 1px;
+            background-color: #ff7a00;
+        }
     }
 }

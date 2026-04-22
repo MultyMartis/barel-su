@@ -1,18 +1,20 @@
 @use '../utils/barel-scale' as *;
 
 .about {
-    background-color: #fcf9f6;
-    border-bottom: 1px solid #e8e4df;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
 }
 
 .about__container {
-    padding-top: $barel-section-pad-y-mobile;
-    padding-bottom: $barel-section-pad-y-mobile;
+    padding-top: $barel-section-pad-y-desktop;
+    padding-bottom: $barel-section-pad-y-desktop;
+    padding-left: $barel-section-pad-x-desktop;
+    padding-right: $barel-section-pad-x-desktop;
 }
 
 .about__title {
-    margin: 0 0 $barel-space-h2-to-content-mobile;
-    font-size: $barel-heading-section-mobile;
+    margin: 0 0 $barel-space-h2-to-content-desktop;
+    font-size: $barel-heading-section-desktop;
     font-weight: $barel-heading-section-weight;
     line-height: $barel-heading-section-lh;
     letter-spacing: $barel-heading-section-track;
@@ -20,14 +22,14 @@
 }
 
 .about__copy {
-    margin-bottom: 40px;
+    margin-bottom: 48px;
     max-width: 920px;
 }
 
 .about__paragraph {
     margin: 0 0 18px;
-    font-size: $barel-body-fs-desktop;
-    line-height: $barel-body-lh-relaxed;
+    font-size: 17px;
+    line-height: 1.7;
     color: $barel-color-body;
 
     &:last-child {
@@ -41,9 +43,9 @@
 
 .about__features {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 28px 20px;
-    margin: 0 0 32px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 32px 24px;
+    margin: 0 0 40px;
     padding: 0;
     list-style: none;
 }
@@ -72,10 +74,10 @@
 .about__caption {
     margin: 0;
     max-width: 280px;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 700;
     line-height: 1.35;
-    letter-spacing: 0.04em;
+    letter-spacing: 0.06em;
     text-transform: uppercase;
     color: #1a1a1a;
 }
@@ -101,46 +103,46 @@
     }
 }
 
-@media (min-width: 1025px) {
+.barel-top-layout__content > .about {
+    background-color: #fcf9f6;
+    border-bottom-color: #e5e5e5;
+}
+
+@media (max-width: 1024px) {
     .about {
-        background-color: #ffffff;
-        border-bottom-color: #e5e5e5;
+        background-color: #fcf9f6;
+        border-bottom-color: #e8e4df;
     }
 
     .about__container {
-        padding-top: $barel-section-pad-y-desktop;
-        padding-bottom: $barel-section-pad-y-desktop;
-        padding-left: $barel-section-pad-x-desktop;
-        padding-right: $barel-section-pad-x-desktop;
+        padding-top: $barel-section-pad-y-mobile;
+        padding-bottom: $barel-section-pad-y-mobile;
+        padding-left: 15px;
+        padding-right: 15px;
     }
 
     .about__title {
-        margin-bottom: $barel-space-h2-to-content-desktop;
-        font-size: $barel-heading-section-desktop;
+        margin: 0 0 $barel-space-h2-to-content-mobile;
+        font-size: $barel-heading-section-mobile;
     }
 
     .about__copy {
-        margin-bottom: 48px;
-    }
-
-    .about__paragraph {
-        font-size: 17px;
-        line-height: 1.7;
-    }
-
-    .about__features {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 32px 24px;
         margin-bottom: 40px;
     }
 
-    .about__caption {
-        font-size: 12px;
-        letter-spacing: 0.06em;
+    .about__paragraph {
+        font-size: $barel-body-fs-desktop;
+        line-height: $barel-body-lh-relaxed;
     }
 
-    .barel-top-layout__content > .about {
-        background-color: #fcf9f6;
-        border-bottom-color: #e5e5e5;
+    .about__features {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px 20px;
+        margin-bottom: 32px;
+    }
+
+    .about__caption {
+        font-size: 13px;
+        letter-spacing: 0.04em;
     }
 }
