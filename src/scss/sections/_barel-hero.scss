@@ -63,6 +63,30 @@
     max-width: 580px;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+    .barel-hero__content {
+        animation: barel-hero-content-enter 0.52s $barel-motion-ease forwards;
+    }
+}
+
+@keyframes barel-hero-content-enter {
+    from {
+        opacity: 0;
+        transform: translate3d(0, $barel-reveal-shift, 0);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .barel-hero__content {
+        animation: none;
+    }
+}
+
 .barel-hero__title {
     margin: 0 0 16px;
     font-size: 38px;
@@ -107,6 +131,21 @@
     text-decoration: none;
     text-align: center;
     border: 2px solid transparent;
+    transform: scale(1);
+    transition: background-color $barel-motion-duration $barel-motion-ease, border-color $barel-motion-duration $barel-motion-ease, box-shadow $barel-motion-duration $barel-motion-ease, transform $barel-press-duration $barel-press-ease;
+
+    &:focus {
+        outline: none;
+    }
+
+    &:focus-visible {
+        outline: 2px solid $barel-focus-ring;
+        outline-offset: 3px;
+    }
+
+    &:active {
+        transform: scale(0.99);
+    }
 }
 
 .barel-hero__btn--primary {
@@ -114,23 +153,39 @@
     background-color: #ff7a00;
     border-color: #ff7a00;
     box-shadow: 0 6px 20px rgba(255, 122, 0, 0.28);
-}
 
-.barel-hero__btn--primary:hover {
-    background-color: #e86e00;
-    border-color: #e86e00;
-    box-shadow: 0 8px 24px rgba(255, 122, 0, 0.32);
+    @media (hover: hover) and (pointer: fine) {
+        &:hover {
+            background-color: #e86e00;
+            border-color: #e86e00;
+            box-shadow: 0 8px 24px rgba(255, 122, 0, 0.32);
+        }
+    }
+
+    &:active {
+        background-color: #cf5a00;
+        border-color: #cf5a00;
+        box-shadow: 0 4px 14px rgba(255, 122, 0, 0.22);
+    }
 }
 
 .barel-hero__btn--ghost {
     color: #ffffff;
     background-color: rgba(255, 255, 255, 0.04);
     border-color: rgba(255, 255, 255, 0.72);
-}
 
-.barel-hero__btn--ghost:hover {
-    background-color: rgba(255, 255, 255, 0.12);
-    border-color: #ffffff;
+    @media (hover: hover) and (pointer: fine) {
+        &:hover {
+            background-color: rgba(255, 255, 255, 0.12);
+            border-color: #ffffff;
+        }
+    }
+
+    &:active {
+        background-color: rgba(255, 255, 255, 0.08);
+        border-color: rgba(255, 255, 255, 0.92);
+        box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2);
+    }
 }
 
 @media (max-width: 1024px) {

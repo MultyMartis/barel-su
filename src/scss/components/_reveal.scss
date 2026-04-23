@@ -1,0 +1,53 @@
+@use '../utils/barel-scale' as *;
+
+// Without JS: [data-reveal] stays fully visible (no .js on <html>).
+[data-reveal] {
+    opacity: 1;
+    transform: none;
+}
+
+// With JS: hidden until .is-revealed (see reveal-on-scroll.js).
+.js [data-reveal] {
+    transition: opacity $barel-reveal-duration $barel-motion-ease, transform $barel-reveal-duration $barel-motion-ease;
+}
+
+.js [data-reveal]:not(.is-revealed) {
+    opacity: 0;
+    transform: translate3d(0, $barel-reveal-shift, 0);
+}
+
+.js [data-reveal].is-revealed {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+}
+
+.js .material-advantages[data-reveal]:not(.is-revealed) .material-advantages__icon-wrap,
+.js .about[data-reveal]:not(.is-revealed) .about__icon-wrap {
+    opacity: 0;
+    transform: scale(0.94);
+}
+
+.js .material-advantages[data-reveal].is-revealed .material-advantages__icon-wrap,
+.js .about[data-reveal].is-revealed .about__icon-wrap {
+    opacity: 1;
+    transform: scale(1);
+    transition: opacity 0.32s $barel-motion-ease 0.12s, transform 0.32s $barel-motion-ease 0.12s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    [data-reveal],
+    .js [data-reveal] {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .material-advantages[data-reveal] .material-advantages__icon-wrap,
+    .about[data-reveal] .about__icon-wrap,
+    .js .material-advantages[data-reveal] .material-advantages__icon-wrap,
+    .js .about[data-reveal] .about__icon-wrap {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}

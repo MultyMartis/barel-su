@@ -24,6 +24,8 @@
     <link rel="shortcut icon" href="assets/favicon/favicon.svg" type="image/svg+xml">
 
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0.35/dist/fancybox/fancybox.css" />
 </head>
 
 <body>
@@ -52,7 +54,7 @@
     </div>
 </nav>
 
-        <section class="page-intro">
+        <section class="page-intro" data-reveal>
     <div class="container">
         <h1 class="page-intro__title">About this starter</h1>
         <p class="page-intro__text">This starter keeps structure clean for static layout, WordPress themes, and OpenCart templates.</p>
@@ -60,7 +62,7 @@
 </section>
 
 
-        <section class="advantages">
+        <section class="advantages" data-reveal>
     <div class="container">
         <h2 class="section-title">Advantages</h2>
         <ul class="advantages__list">
@@ -80,7 +82,7 @@
     </div>
 </section>
 
-        <section class="contacts">
+        <section class="contacts" data-reveal>
     <div class="container">
         <h2 class="section-title">Contacts</h2>
         <p class="contacts__text">Email: hello@example.com</p>
@@ -188,7 +190,11 @@
     </div>
 </div>
 
-    <script type="module" src="assets/js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0.35/dist/fancybox/fancybox.umd.js"></script>
+<script src="assets/js/modules/gallery-lightbox.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="assets/js/modules/portfolio-examples.js"></script>
+<script type="module" src="assets/js/main.js"></script>
 
 </body>
 </html>

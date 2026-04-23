@@ -1,3 +1,5 @@
+@use '../utils/barel-scale' as *;
+
 .btn {
     display: inline-flex;
     align-items: center;
@@ -9,9 +11,59 @@
     background: transparent;
     color: #e6e9ef;
     cursor: pointer;
+    transform: scale(1);
+    transition: background-color $barel-motion-duration $barel-motion-ease, color $barel-motion-duration $barel-motion-ease, border-color $barel-motion-duration $barel-motion-ease, box-shadow $barel-motion-duration $barel-motion-ease, transform $barel-press-duration $barel-press-ease;
+
+    @media (hover: hover) and (pointer: fine) {
+        &:hover {
+            background-color: rgba(138, 161, 255, 0.12);
+            border-color: #a6b6ff;
+        }
+    }
+
+    &:active {
+        transform: scale(0.99);
+        border-color: #7d92e8;
+        background-color: rgba(138, 161, 255, 0.18);
+    }
+
+    &:focus {
+        outline: none;
+    }
+
+    &:focus-visible {
+        outline: 2px solid $barel-focus-ring;
+        outline-offset: 2px;
+    }
+
+    &:disabled {
+        opacity: 0.45;
+        cursor: not-allowed;
+        transform: none;
+    }
 }
 
 .btn--primary {
     background: #8aa1ff;
     color: #0f1115;
+
+    @media (hover: hover) and (pointer: fine) {
+        &:hover {
+            background-color: #9badff;
+            border-color: #9badff;
+        }
+    }
+
+    &:active {
+        background-color: #7d92e8;
+        border-color: #7d92e8;
+    }
+
+    &:disabled {
+        opacity: 0.45;
+        cursor: not-allowed;
+        transform: none;
+        background-color: #8aa1ff;
+        border-color: #8aa1ff;
+    }
 }

@@ -34,24 +34,46 @@
 }
 
 .video-gallery__thumbs {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 20px;
     margin-left: 0;
     margin-right: 0;
     padding-left: 0;
     padding-right: 0;
     overflow: visible;
-    scroll-snap-type: none;
 }
 
-.video-gallery__thumb {
-    min-width: 0;
-    scroll-snap-align: none;
+@media (min-width: 1025px) {
+    .video-gallery__thumbs:not(.swiper-initialized) {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 20px;
+        scroll-snap-type: none;
+    }
+
+    .video-gallery__thumbs .video-gallery__thumbs-wrapper {
+        display: contents;
+    }
+
+    .video-gallery__thumb {
+        min-width: 0;
+        scroll-snap-align: none;
+    }
 }
 
-.video-gallery__thumb .video-card {
+.video-gallery__thumb.video-card {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
     border-radius: 12px;
+
+    &:focus {
+        outline: none;
+    }
+
+    &:focus-visible {
+        outline: 2px solid $barel-focus-ring;
+        outline-offset: 2px;
+    }
 }
 
 .video-card {
@@ -137,10 +159,15 @@
         border-radius: 12px;
     }
 
-    .video-gallery__thumbs {
+    .video-gallery__thumbs-wrapper {
         display: flex;
         flex-wrap: nowrap;
         gap: 12px;
+        width: max-content;
+    }
+
+    .video-gallery__thumbs:not(.swiper-initialized) {
+        display: block;
         margin-left: -15px;
         margin-right: -15px;
         padding-left: 15px;
@@ -153,9 +180,27 @@
         scrollbar-width: thin;
     }
 
+    .video-gallery__thumbs:not(.swiper-initialized) .video-gallery__thumbs-wrapper {
+        display: flex;
+    }
+
     .video-gallery__thumb {
         flex: 0 0 min(44vw, 200px);
+        width: min(44vw, 200px);
+        max-width: none;
         scroll-snap-align: start;
+    }
+
+    .video-gallery__thumbs.swiper-initialized {
+        margin-left: -15px;
+        margin-right: -15px;
+        padding-left: 15px;
+        padding-right: 15px;
+        overflow: hidden;
+    }
+
+    .video-gallery__thumbs.swiper-initialized .video-gallery__thumb {
+        width: min(44vw, 200px);
     }
 
     .video-card__play {

@@ -169,15 +169,27 @@
     color: #ffffff;
     background-color: #1a1a1a;
     cursor: pointer;
-    transition: background-color 0.15s ease, color 0.15s ease;
+    transform: scale(1);
+    transition: background-color $barel-motion-duration $barel-motion-ease, color $barel-motion-duration $barel-motion-ease, transform $barel-press-duration $barel-press-ease;
 
-    &:hover {
-        background-color: #0d0d0d;
+    @media (hover: hover) and (pointer: fine) {
+        &:hover {
+            background-color: #0d0d0d;
+        }
+    }
+
+    &:active {
+        transform: scale(0.99);
+        background-color: #000000;
+    }
+
+    &:focus {
+        outline: none;
     }
 
     &:focus-visible {
-        outline: 2px solid #ff7a00;
-        outline-offset: 2px;
+        outline: 2px solid $barel-focus-ring;
+        outline-offset: 3px;
     }
 }
 
@@ -218,8 +230,14 @@
     color: #1a1a1a;
     background-color: #ffffff;
 
-    &:hover {
-        background-color: #f0f0f0;
+    @media (hover: hover) and (pointer: fine) {
+        &:hover {
+            background-color: #f0f0f0;
+        }
+    }
+
+    &:active {
+        background-color: #e4e4e4;
     }
 }
 

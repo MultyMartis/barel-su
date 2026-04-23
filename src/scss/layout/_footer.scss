@@ -1,3 +1,5 @@
+@use '../utils/barel-scale' as *;
+
 .site-footer {
     margin-top: 0;
     background-color: #0a0a0a;
@@ -33,11 +35,24 @@
     letter-spacing: 0.02em;
     color: #ffffff;
     text-decoration: none;
-}
+    border-radius: 2px;
+    transition: opacity $barel-motion-duration $barel-motion-ease;
 
-.site-footer__logo:hover {
-    color: #ffffff;
-    opacity: 0.88;
+    @media (hover: hover) and (pointer: fine) {
+        &:hover {
+            color: #ffffff;
+            opacity: 0.88;
+        }
+    }
+
+    &:focus {
+        outline: none;
+    }
+
+    &:focus-visible {
+        outline: 2px solid #ffffff;
+        outline-offset: 3px;
+    }
 }
 
 .site-footer__tagline {
@@ -73,11 +88,15 @@
     border: 1px solid rgba(255, 255, 255, 0.35);
     color: #ffffff;
     text-decoration: none;
-}
+    transition: border-color $barel-motion-duration $barel-motion-ease, background-color $barel-motion-duration $barel-motion-ease;
 
-.site-footer__social-link:hover {
-    border-color: rgba(255, 255, 255, 0.55);
-    color: #ffffff;
+    @media (hover: hover) and (pointer: fine) {
+        &:hover {
+            border-color: rgba(255, 255, 255, 0.55);
+            color: #ffffff;
+            background-color: rgba(255, 255, 255, 0.06);
+        }
+    }
 }
 
 .site-footer__social-link:focus {
@@ -134,10 +153,14 @@
     line-height: 1.45;
     color: #b5b5b5;
     text-decoration: none;
-}
+    border-radius: 2px;
+    transition: color $barel-motion-duration $barel-motion-ease;
 
-.site-footer__link:hover {
-    color: #ffffff;
+    @media (hover: hover) and (pointer: fine) {
+        &:hover {
+            color: #ffffff;
+        }
+    }
 }
 
 .site-footer__link:focus {
@@ -152,6 +175,13 @@
 .site-footer__link--email {
     font-weight: 600;
     color: #ffffff;
+    transition: color $barel-motion-duration $barel-motion-ease, opacity $barel-motion-duration $barel-motion-ease;
+
+    @media (hover: hover) and (pointer: fine) {
+        &:hover {
+            opacity: 0.88;
+        }
+    }
 }
 
 .site-footer__contacts {
@@ -208,10 +238,14 @@
     line-height: 1.45;
     color: #a8a8a8;
     text-decoration: none;
-}
+    border-radius: 2px;
+    transition: color $barel-motion-duration $barel-motion-ease;
 
-.site-footer__legal-link:hover {
-    color: #ffffff;
+    @media (hover: hover) and (pointer: fine) {
+        &:hover {
+            color: #ffffff;
+        }
+    }
 }
 
 .site-footer__legal-link:focus {

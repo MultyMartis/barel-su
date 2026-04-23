@@ -159,7 +159,7 @@
     background-color: #ffffff;
 
     &:focus-visible {
-        outline: 2px solid #ff7a00;
+        outline: 2px solid $barel-focus-ring;
         outline-offset: 2px;
     }
 }
@@ -180,14 +180,34 @@
     color: #ffffff;
     background-color: #ff7a00;
     cursor: pointer;
+    transform: scale(1);
+    transition: background-color $barel-motion-duration $barel-motion-ease, transform $barel-press-duration $barel-press-ease;
 
-    &:hover {
-        filter: brightness(1.03);
+    @media (hover: hover) and (pointer: fine) {
+        &:hover {
+            background-color: #e86e00;
+        }
+    }
+
+    &:active {
+        transform: scale(0.99);
+        background-color: #cf5a00;
+    }
+
+    &:focus {
+        outline: none;
     }
 
     &:focus-visible {
         outline: 2px solid #1a1a1a;
-        outline-offset: 2px;
+        outline-offset: 3px;
+    }
+
+    &:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+        transform: none;
+        background-color: #ff7a00;
     }
 }
 
@@ -283,17 +303,19 @@
     line-height: inherit;
     overflow-wrap: anywhere;
     border-radius: 2px;
-    transition: color 0.15s ease, text-decoration-color 0.15s ease;
+    transition: color $barel-motion-duration $barel-motion-ease, text-decoration-color $barel-motion-duration $barel-motion-ease;
 
     &:visited {
         color: $barel-color-body;
     }
 
-    &:hover {
-        color: #ff7a00;
-        text-decoration: underline;
-        text-decoration-color: rgba(255, 122, 0, 0.55);
-        text-underline-offset: 3px;
+    @media (hover: hover) and (pointer: fine) {
+        &:hover {
+            color: #ff7a00;
+            text-decoration: underline;
+            text-decoration-color: rgba(255, 122, 0, 0.55);
+            text-underline-offset: 3px;
+        }
     }
 
     &:focus {
@@ -301,7 +323,7 @@
     }
 
     &:focus-visible {
-        outline: 2px solid #ff7a00;
+        outline: 2px solid $barel-focus-ring;
         outline-offset: 2px;
     }
 

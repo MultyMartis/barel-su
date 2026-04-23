@@ -143,15 +143,35 @@
     color: #ffffff;
     background-color: #ff7a00;
     cursor: pointer;
-}
+    transform: scale(1);
+    transition: background-color $barel-motion-duration $barel-motion-ease, transform $barel-press-duration $barel-press-ease;
 
-.consultation__button:focus {
-    outline: none;
-}
+    @media (hover: hover) and (pointer: fine) {
+        &:hover {
+            background-color: #e86e00;
+        }
+    }
 
-.consultation__button:focus-visible {
-    outline: 2px solid #1a1a1a;
-    outline-offset: 3px;
+    &:active {
+        transform: scale(0.99);
+        background-color: #cf5a00;
+    }
+
+    &:focus {
+        outline: none;
+    }
+
+    &:focus-visible {
+        outline: 2px solid #1a1a1a;
+        outline-offset: 3px;
+    }
+
+    &:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+        transform: none;
+        background-color: #ff7a00;
+    }
 }
 
 .consultation__note {

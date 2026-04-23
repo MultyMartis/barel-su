@@ -122,10 +122,23 @@
     line-height: $barel-small-lh;
     color: #353535;
     text-decoration: none;
-}
+    border-radius: 2px;
+    transition: color $barel-motion-duration $barel-motion-ease;
 
-.barel-sidebar__link:hover {
-    color: #ff7a00;
+    @media (hover: hover) and (pointer: fine) {
+        &:hover {
+            color: #ff7a00;
+        }
+    }
+
+    &:focus {
+        outline: none;
+    }
+
+    &:focus-visible {
+        outline: 2px solid $barel-focus-ring;
+        outline-offset: 2px;
+    }
 }
 
 .barel-sidebar__checks {
@@ -183,10 +196,23 @@
     color: #1a1a1a;
     text-decoration: underline;
     text-underline-offset: 3px;
-}
+    border-radius: 2px;
+    transition: color $barel-motion-duration $barel-motion-ease;
 
-.barel-sidebar__download:hover {
-    color: #ff7a00;
+    @media (hover: hover) and (pointer: fine) {
+        &:hover {
+            color: #ff7a00;
+        }
+    }
+
+    &:focus {
+        outline: none;
+    }
+
+    &:focus-visible {
+        outline: 2px solid $barel-focus-ring;
+        outline-offset: 3px;
+    }
 }
 
 .barel-sidebar__cta {
@@ -205,10 +231,30 @@
     text-decoration: none;
     text-align: center;
     box-shadow: 0 4px 14px rgba(255, 122, 0, 0.22);
-}
+    transform: scale(1);
+    transition: background-color $barel-motion-duration $barel-motion-ease, box-shadow $barel-motion-duration $barel-motion-ease, transform $barel-press-duration $barel-press-ease;
 
-.barel-sidebar__cta:hover {
-    background-color: #e86e00;
+    @media (hover: hover) and (pointer: fine) {
+        &:hover {
+            background-color: #e86e00;
+            box-shadow: 0 5px 16px rgba(255, 122, 0, 0.26);
+        }
+    }
+
+    &:active {
+        transform: scale(0.99);
+        background-color: #cf5a00;
+        box-shadow: 0 3px 10px rgba(255, 122, 0, 0.2);
+    }
+
+    &:focus {
+        outline: none;
+    }
+
+    &:focus-visible {
+        outline: 2px solid #1a1a1a;
+        outline-offset: 3px;
+    }
 }
 
 @media (max-width: 1024px) {

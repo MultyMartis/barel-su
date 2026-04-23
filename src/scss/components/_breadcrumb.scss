@@ -1,3 +1,5 @@
+@use '../utils/barel-scale' as *;
+
 .breadcrumb {
     padding: 16px 0;
 }
@@ -20,4 +22,26 @@
 .breadcrumb__item {
     font-size: 14px;
     opacity: 0.8;
+}
+
+.breadcrumb a {
+    color: inherit;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: opacity $barel-motion-duration $barel-motion-ease, color $barel-motion-duration $barel-motion-ease;
+
+    @media (hover: hover) and (pointer: fine) {
+        &:hover {
+            opacity: 1;
+        }
+    }
+
+    &:focus {
+        outline: none;
+    }
+
+    &:focus-visible {
+        outline: 2px solid $barel-focus-ring;
+        outline-offset: 3px;
+    }
 }
