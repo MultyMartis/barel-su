@@ -1763,54 +1763,141 @@
     </div>
 </section>
 
-        <section class="faq" data-reveal aria-labelledby="faq-title">
+        <section class="faq" data-reveal data-accordion aria-labelledby="faq-title">
     <div class="faq__container">
         <h2 class="faq__title" id="faq-title">Частые вопросы</h2>
 
         <div class="faq__list">
             <details class="faq-item" open>
-                <summary class="faq-item__summary">
-                    <span class="faq-item__question">Сколько времени занимает изготовление купели?</span>
+                <summary
+                    class="faq-item__summary"
+                    data-accordion-button
+                    aria-controls="faq-panel-1"
+                    aria-expanded="true"
+                >
+                    <span class="faq-item__question" id="faq-q-1">Сколько времени занимает изготовление купели?</span>
                     <span class="faq-item__icon" aria-hidden="true"></span>
                 </summary>
-                <div class="faq-item__content">
+                <div
+                    class="faq-item__content"
+                    id="faq-panel-1"
+                    data-accordion-panel
+                    role="region"
+                    aria-labelledby="faq-q-1"
+                    aria-hidden="false"
+                >
                     <p class="faq-item__answer">Срок изготовления купели составляет от 7 до 14 рабочих дней в зависимости от сложности конструкции. Мы всегда стараемся выполнить заказ в кратчайшие сроки.</p>
                 </div>
             </details>
 
             <details class="faq-item">
-                <summary class="faq-item__summary">
-                    <span class="faq-item__question">Вы предоставляете гарантию?</span>
+                <summary
+                    class="faq-item__summary"
+                    data-accordion-button
+                    aria-controls="faq-panel-2"
+                    aria-expanded="false"
+                >
+                    <span class="faq-item__question" id="faq-q-2">Вы предоставляете гарантию?</span>
                     <span class="faq-item__icon" aria-hidden="true"></span>
                 </summary>
+                <div
+                    class="faq-item__content"
+                    id="faq-panel-2"
+                    data-accordion-panel
+                    role="region"
+                    aria-labelledby="faq-q-2"
+                    aria-hidden="true"
+                >
+                    <p class="faq-item__answer">Да: на наши изделия распространяется гарантия производителя — до 5 лет в зависимости от модели и условий эксплуатации. Подробности уточняйте у менеджера при оформлении заказа.</p>
+                </div>
             </details>
 
             <details class="faq-item">
-                <summary class="faq-item__summary">
-                    <span class="faq-item__question">Нужен ли фундамент под установку?</span>
+                <summary
+                    class="faq-item__summary"
+                    data-accordion-button
+                    aria-controls="faq-panel-3"
+                    aria-expanded="false"
+                >
+                    <span class="faq-item__question" id="faq-q-3">Нужен ли фундамент под установку?</span>
                     <span class="faq-item__icon" aria-hidden="true"></span>
                 </summary>
+                <div
+                    class="faq-item__content"
+                    id="faq-panel-3"
+                    data-accordion-panel
+                    role="region"
+                    aria-labelledby="faq-q-3"
+                    aria-hidden="true"
+                >
+                    <p class="faq-item__answer">Нужна ровная устойчивая площадка, которая выдержит вес с водой. Отдельный монолитный фундамент не всегда обязателен — конкретные требования зависят от модели и места установки; проконсультируем по вашему участку.</p>
+                </div>
             </details>
 
             <details class="faq-item">
-                <summary class="faq-item__summary">
-                    <span class="faq-item__question">Можно ли использовать купель зимой?</span>
+                <summary
+                    class="faq-item__summary"
+                    data-accordion-button
+                    aria-controls="faq-panel-4"
+                    aria-expanded="false"
+                >
+                    <span class="faq-item__question" id="faq-q-4">Можно ли использовать купель зимой?</span>
                     <span class="faq-item__icon" aria-hidden="true"></span>
                 </summary>
+                <div
+                    class="faq-item__content"
+                    id="faq-panel-4"
+                    data-accordion-panel
+                    role="region"
+                    aria-labelledby="faq-q-4"
+                    aria-hidden="true"
+                >
+                    <p class="faq-item__answer">Да, при соблюдении правил эксплуатации и подготовки купели к холоду (слив воды, защита от льда в неиспользуемом состоянии и т.д.). Рекомендации зависят от материала и комплектации — их передаём вместе с изделием.</p>
+                </div>
             </details>
 
             <details class="faq-item">
-                <summary class="faq-item__summary">
-                    <span class="faq-item__question">Есть ли у вас доставка?</span>
+                <summary
+                    class="faq-item__summary"
+                    data-accordion-button
+                    aria-controls="faq-panel-5"
+                    aria-expanded="false"
+                >
+                    <span class="faq-item__question" id="faq-q-5">Есть ли у вас доставка?</span>
                     <span class="faq-item__icon" aria-hidden="true"></span>
                 </summary>
+                <div
+                    class="faq-item__content"
+                    id="faq-panel-5"
+                    data-accordion-panel
+                    role="region"
+                    aria-labelledby="faq-q-5"
+                    aria-hidden="true"
+                >
+                    <p class="faq-item__answer">Организуем доставку по России и в страны СНГ. Стоимость и сроки рассчитываются индивидуально в зависимости от габаритов заказа и адреса.</p>
+                </div>
             </details>
 
             <details class="faq-item">
-                <summary class="faq-item__summary">
-                    <span class="faq-item__question">Можно ли заказать купель по индивидуальным размерам?</span>
+                <summary
+                    class="faq-item__summary"
+                    data-accordion-button
+                    aria-controls="faq-panel-6"
+                    aria-expanded="false"
+                >
+                    <span class="faq-item__question" id="faq-q-6">Можно ли заказать купель по индивидуальным размерам?</span>
                     <span class="faq-item__icon" aria-hidden="true"></span>
                 </summary>
+                <div
+                    class="faq-item__content"
+                    id="faq-panel-6"
+                    data-accordion-panel
+                    role="region"
+                    aria-labelledby="faq-q-6"
+                    aria-hidden="true"
+                >
+                    <p class="faq-item__answer">Да, возможно изготовление по индивидуальным размерам и пожеланиям. Обсудим конструкцию, материалы и сроки на этапе проектирования.</p>
+                </div>
             </details>
         </div>
     </div>

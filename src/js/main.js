@@ -4,6 +4,8 @@ import { initRevealOnScroll } from './modules/reveal-on-scroll.js';
 
 import { initVideoGalleryThumbs } from './modules/video-gallery-thumbs.js';
 
+import { initFaqAccordion } from './modules/faq-accordion.js';
+
 function runInit(label, fn) {
     try {
         fn();
@@ -18,6 +20,7 @@ function boot() {
     runInit('initModal', initModal);
     runInit('initVideoGalleryThumbs', initVideoGalleryThumbs);
     runInit('initRevealOnScroll', initRevealOnScroll);
+    runInit('initFaqAccordion', initFaqAccordion);
 }
 
 if (document.readyState === 'loading') {
